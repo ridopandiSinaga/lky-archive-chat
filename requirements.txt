@@ -1,0 +1,5 @@
+streamlit==1.68.0
+openai==3.62.2
+python-dotenv==1.2.4
+fastembed==0.8.1
+numpy==2.4.6

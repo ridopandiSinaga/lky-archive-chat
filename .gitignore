@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv/
+.cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+node_modules/
+*.log
+eval/my-*.json
