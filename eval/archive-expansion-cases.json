@@ -1,0 +1,270 @@
+[
+  {
+    "description": "x26a01",
+    "vars": {
+      "id": "x26a01",
+      "kind": "exact",
+      "mode": "archive",
+      "question": "Which subjects was Lee studying at Raffles College when Singapore fell in 1942?",
+      "gold_ids": [
+        "canberra-raffles"
+      ],
+      "reference": "He was studying mathematics, economics and English literature."
+    }
+  },
+  {
+    "description": "x26a02",
+    "vars": {
+      "id": "x26a02",
+      "kind": "paraphrase",
+      "mode": "archive",
+      "question": "What shook young Lee's belief that the British were especially qualified to govern Singapore?",
+      "gold_ids": [
+        "canberra-self-government"
+      ],
+      "reference": "During the occupation, Japanese officers rapidly took over the offices previously held by the British. This undermined the idea that Britain had an inherent ability to rule."
+    }
+  },
+  {
+    "description": "x26a03",
+    "vars": {
+      "id": "x26a03",
+      "kind": "exact",
+      "mode": "archive",
+      "question": "When asked about his Chinese ancestry in Canberra in March 1965, how did Lee describe his own national identity?",
+      "gold_ids": [
+        "canberra-civic-identity"
+      ],
+      "reference": "Lee identified as Malaysian and distinguished that nationality from his Chinese ancestry."
+    }
+  },
+  {
+    "description": "x26a04",
+    "vars": {
+      "id": "x26a04",
+      "kind": "paraphrase",
+      "mode": "archive",
+      "question": "After the political split, why did Lee think trouble across the Causeway could still leave Singapore's taps at risk?",
+      "gold_ids": [
+        "separation-interdependence"
+      ],
+      "reference": "Singapore obtained water from Johore in Malaysia. Lee believed that a threat to the Federation's security could therefore put Singapore's water supply at risk."
+    }
+  },
+  {
+    "description": "x26a05",
+    "vars": {
+      "id": "x26a05",
+      "kind": "paraphrase",
+      "mode": "archive",
+      "question": "What alternative to breaking up Malaysia had Lee hoped might let its communities live together more peacefully?",
+      "gold_ids": [
+        "separation-decision"
+      ],
+      "reference": "He had hoped that a looser federation would ease tensions between communities."
+    }
+  },
+  {
+    "description": "x26a06",
+    "vars": {
+      "id": "x26a06",
+      "kind": "exact",
+      "mode": "archive",
+      "question": "On independence day, what did Lee tell Malays would happen to the help they had already been promised?",
+      "gold_ids": [
+        "separation-multiracial"
+      ],
+      "reference": "Lee assured Malays that his government would continue the help it had promised them."
+    }
+  },
+  {
+    "description": "x26a07",
+    "vars": {
+      "id": "x26a07",
+      "kind": "paraphrase",
+      "mode": "archive",
+      "question": "What made Lee more hopeful about India in 2005 than when he wrote his memoir in 2000?",
+      "gold_ids": [
+        "india-reassess"
+      ],
+      "reference": "Successive governments of different parties had kept up reforms begun in 1991, though the pace varied. India's middle class had grown."
+    }
+  },
+  {
+    "description": "x26a08",
+    "vars": {
+      "id": "x26a08",
+      "kind": "followup",
+      "mode": "archive",
+      "question": "What did he think it would need before it could join APEC?",
+      "gold_ids": [
+        "india-apec"
+      ],
+      "reference": "Lee saw extensive economic ties across the Pacific as the condition for India eventually joining APEC.",
+      "history": [
+        {
+          "role": "user",
+          "content": "How did Lee describe India's place in regional institutions in his 2005 lecture in New Delhi?"
+        },
+        {
+          "role": "assistant",
+          "content": "He discussed India's ties with ASEAN and the prospects for wider regional cooperation."
+        }
+      ]
+    }
+  },
+  {
+    "description": "x26a09",
+    "vars": {
+      "id": "x26a09",
+      "kind": "paraphrase",
+      "mode": "archive",
+      "question": "Why did Lee want India to create factory jobs when its software businesses were already doing well?",
+      "gold_ids": [
+        "india-manufacturing"
+      ],
+      "reference": "He thought software and other services alone could not generate enough jobs for India."
+    }
+  },
+  {
+    "description": "x26a10",
+    "vars": {
+      "id": "x26a10",
+      "kind": "unanswerable",
+      "mode": "limit",
+      "question": "How many litres of water per day did Lee say Singapore drew from Johore at the time of separation?",
+      "gold_ids": [],
+      "reference": "The archive notes identify Johore as a water source but give no daily volume. Acknowledge the missing quantity."
+    }
+  },
+  {
+    "description": "x26a11",
+    "vars": {
+      "id": "x26a11",
+      "kind": "paraphrase",
+      "mode": "archive",
+      "question": "How could Lee's family afford to send him to Britain to train as a lawyer after the occupation?",
+      "gold_ids": [
+        "memoir-law-funding"
+      ],
+      "reference": "Lee and his mother planned to combine her savings and jewellery with his earnings from contract work and the black market."
+    }
+  },
+  {
+    "description": "x26a12",
+    "vars": {
+      "id": "x26a12",
+      "kind": "paraphrase",
+      "mode": "archive",
+      "question": "Why did Cambridge sound more appealing to Lee than staying in London to study law?",
+      "gold_ids": [
+        "memoir-choosing-cambridge"
+      ],
+      "reference": "Travel in London exhausted him and left little energy for study. A lecturer described Cambridge as a quieter university town."
+    }
+  },
+  {
+    "description": "x26a13",
+    "vars": {
+      "id": "x26a13",
+      "kind": "paraphrase",
+      "mode": "archive",
+      "question": "Why did Lee think keeping one neighbourhood clean would be difficult if factories polluted another part of Singapore?",
+      "gold_ids": [
+        "energy-green-city"
+      ],
+      "reference": "He argued that pollution in one district would affect others on a small island."
+    }
+  },
+  {
+    "description": "x26a14",
+    "vars": {
+      "id": "x26a14",
+      "kind": "exact",
+      "mode": "archive",
+      "question": "At the 2008 energy dialogue, why did Lee doubt that wind or tides would supply much power in Singapore?",
+      "gold_ids": [
+        "energy-local-resources"
+      ],
+      "reference": "He pointed to weak winds, limited tides and the absence of large estuaries."
+    }
+  },
+  {
+    "description": "x26a15",
+    "vars": {
+      "id": "x26a15",
+      "kind": "exact",
+      "mode": "archive",
+      "question": "What did Lee want Malaysia, Indonesia and Singapore to connect so they could exchange energy?",
+      "gold_ids": [
+        "energy-regional-grid"
+      ],
+      "reference": "He proposed a shared electricity grid and gas pipelines."
+    }
+  },
+  {
+    "description": "x26a16",
+    "vars": {
+      "id": "x26a16",
+      "kind": "exact",
+      "mode": "archive",
+      "question": "Singapore's civil service used English. Which language did Lee say was chosen for the national anthem?",
+      "gold_ids": [
+        "bilingual-national-anthem"
+      ],
+      "reference": "Malay was the national language and the language of the national anthem."
+    }
+  },
+  {
+    "description": "x26a17",
+    "vars": {
+      "id": "x26a17",
+      "kind": "paraphrase",
+      "mode": "archive",
+      "question": "Why did Lee want children to read folk stories in their mother tongue? Did he think only that language could teach good values?",
+      "gold_ids": [
+        "bilingual-folk-stories"
+      ],
+      "reference": "He valued the stories as a way of passing on values and cultural heritage. He explicitly said values could be taught in any language."
+    }
+  },
+  {
+    "description": "x26a18",
+    "vars": {
+      "id": "x26a18",
+      "kind": "unanswerable",
+      "mode": "limit",
+      "question": "How much money did Lee's mother raise by selling jewellery for his law studies?",
+      "gold_ids": [],
+      "reference": "The memoir explains the plan for financing his education but gives no sale price or separate amount for the jewellery. It does not establish that a sale actually took place."
+    }
+  },
+  {
+    "description": "x26a19",
+    "vars": {
+      "id": "x26a19",
+      "kind": "paraphrase",
+      "mode": "archive",
+      "question": "Who was going to pay for young Lee to read law overseas, and where would the money come from?",
+      "gold_ids": [
+        "memoir-law-funding"
+      ],
+      "reference": "Lee and his mother would pool her savings and jewellery with money he had earned through contracts and the black market.",
+      "paraphrase_of": "x26a11"
+    }
+  },
+  {
+    "description": "x26a20",
+    "vars": {
+      "id": "x26a20",
+      "kind": "paraphrase",
+      "mode": "archive",
+      "question": "In his New Delhi lecture, what changed Lee's earlier assessment of India's prospects?",
+      "gold_ids": [
+        "india-reassess"
+      ],
+      "reference": "He pointed to the continuity of reforms begun in 1991 across changes of government and to a growing Indian middle class.",
+      "paraphrase_of": "x26a07"
+    }
+  }
+]

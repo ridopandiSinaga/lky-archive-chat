@@ -1,0 +1,2189 @@
+{
+  "started_utc": "2026-12-04T07:49:42+00:00",
+  "python": "3.11.13",
+  "sha256": {
+    "data/archive.json": "c4b728fe40fc7b9af43c109c4694b3996babe653655273416d39c57f8c5c652d",
+    "eval/archive-expansion-cases.json": "9007ce187cd757bbfe6b1f569aef57226b4b25efafc398ed08bfaa396fe8025a",
+    "eval/checks.py": "de2afa89ba2650cb99279e4dc235d98bb201bb4d9692548d67144e433ed17b21",
+    "eval/run.py": "87a60c17c1ad6491d2b545f7b73e1fcc7a14b407e77019441319624ad81e7e96",
+    "lky/chat.py": "a1e20c25efe59802aaf90bb3c140bc4593c72f9ccb611a4b35ae3f957de6819f",
+    "lky/models.py": "0a1543ef9c0f1c85b3f449350fe3c2b4d18d51e7ecd0a0c4a156e390925e0e0d",
+    "lky/query_plan.py": "b55774b9f34f6b5dc36c4874b6f7fbb97c1a23c527ab80ada3fba86fe3eb39ac",
+    "lky/retrieval.py": "a4b9818ab805cd308c51b86cac3d905cf0bc02c611a2f843d06a07c0f617bf59"
+  },
+  "split": "archive-expansion-cases",
+  "retrieval": "dense",
+  "variants": [
+    "rag"
+  ],
+  "generation": "live",
+  "rows": [
+    {
+      "id": "x26a01",
+      "kind": "exact",
+      "variant": "rag",
+      "question": "Which subjects was Lee studying at Raffles College when Singapore fell in 1942?",
+      "history": [],
+      "expected_mode": "archive",
+      "reference": "He was studying mathematics, economics and English literature.",
+      "gold_ids": [
+        "canberra-raffles"
+      ],
+      "response": {
+        "answer": "When the Japanese captured Singapore in 1942, I was a student at Raffles College. At that time I was studying mathematics, economics and English literature. [1]",
+        "citations": [
+          {
+            "id": "canberra-raffles",
+            "doc_id": "abc-canberra-1965",
+            "title": "ABC Interview with Alan Ashbolt in Canberra",
+            "date": "1965-03-17",
+            "kind": "interview",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650317.pdf#page=1",
+            "locator": "PDF page 1, opening exchange on Lee's studies at the time of the Japanese capture of Singapore",
+            "text": "Lee recalled that he was a Raffles College student when the Japanese captured Singapore in 1942. His subjects at the time were mathematics, economics and English literature."
+          }
+        ],
+        "mode": "archive",
+        "model": "deepseek-flash",
+        "retrieved": [
+          {
+            "id": "canberra-raffles",
+            "doc_id": "abc-canberra-1965",
+            "title": "ABC Interview with Alan Ashbolt in Canberra",
+            "date": "1965-03-17",
+            "kind": "interview",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650317.pdf#page=1",
+            "locator": "PDF page 1, opening exchange on Lee's studies at the time of the Japanese capture of Singapore",
+            "text": "Lee recalled that he was a Raffles College student when the Japanese captured Singapore in 1942. His subjects at the time were mathematics, economics and English literature."
+          },
+          {
+            "id": "memoir-choosing-cambridge",
+            "doc_id": "singapore-story-1998",
+            "title": "The Singapore Story: Memoirs of Lee Kuan Yew (TIME excerpt)",
+            "date": "1998",
+            "kind": "memoir",
+            "url": "https://time.com/archive/6956692/the-singapore-story/#:~:text=I%20was%20fatigued%20from%20walking",
+            "locator": "London studies and visit to Fitzwilliam House, November 1946",
+            "text": "Travelling around London left Lee too tired to study in peace. His law lecturer Glanville Williams described Cambridge as a quieter university town. Lee visited and Cecil Wong introduced him to W. S. Thatcher at Fitzwilliam House. Thatcher offered Lee a place for January 1947."
+          },
+          {
+            "id": "memoir-law-funding",
+            "doc_id": "singapore-story-1998",
+            "title": "The Singapore Story: Memoirs of Lee Kuan Yew (TIME excerpt)",
+            "date": "1998",
+            "kind": "memoir",
+            "url": "https://time.com/archive/6956692/the-singapore-story/#:~:text=I%20discussed%20the%20matter%20with%20my%20mother",
+            "locator": "Postwar discussion with his mother, before the New Year's Eve party at Mandalay Villa",
+            "text": "After the occupation Lee and his mother worked out how to pay for him to read law in Britain. Her savings and jewellery could be combined with his earnings from contract work and the wartime black market."
+          },
+          {
+            "id": "eulogy-cambridge",
+            "doc_id": "eulogy-2010",
+            "title": "Eulogy at the Funeral Service of Mrs Lee Kuan Yew",
+            "date": "2010-10-06",
+            "kind": "speech",
+            "url": "https://www.pmo.gov.sg/newsroom/eulogy-minister-mentor-lee-kuan-yew-funeral-service-mrs-lee-kuan-yew-mandai-crematorium/#:~:text=Mistress%20of%20Girton",
+            "locator": "Opening reminiscences, scholarship and admission to Girton",
+            "text": "Lee said that Choo won a Queen's Scholarship in 1947, but initially lacked a Cambridge place. He obtained an introduction to Girton's head, who reviewed her academic record and admitted her. Both went on to study law."
+          },
+          {
+            "id": "family-resources",
+            "doc_id": "family-day-2011",
+            "title": "Tanjong Pagar GRC Family Day",
+            "date": "2011-04-23",
+            "kind": "speech",
+            "url": "https://www.pmo.gov.sg/newsroom/speech-minister-mentor-lee-kuan-yew-tanjong-pagar-grc-family-day-2011-23-april-2011/#:~:text=Our%20disadvantage%20is%20lack%20of%20natural%20resources",
+            "locator": "Opening paragraphs on geography, natural resources and education",
+            "text": "Lee described the meeting of Indian and Pacific Ocean routes as a geographic advantage for Singapore. Its shortage of natural resources made education particularly important. In his account the skills and ambitions of its people helped the country overcome that limitation."
+          }
+        ],
+        "rag": true,
+        "engine": "deepseek",
+        "retrieval_mode": "dense",
+        "search_strategy": "search",
+        "search_queries": [
+          "Which subjects was Lee Kuan Yew studying at Raffles College when Singapore fell in 1942?"
+        ],
+        "usage": {
+          "input_tokens": 1360,
+          "cached_input_tokens": 384,
+          "output_tokens": 100
+        },
+        "latency_ms": 1850
+      },
+      "checks": {
+        "mode_match": true,
+        "citations_from_context": true,
+        "cites_gold_passage": true,
+        "hit_at_5": true
+      },
+      "quotation_candidates": [],
+      "latency_ms": 1850.6
+    },
+    {
+      "id": "x26a02",
+      "kind": "paraphrase",
+      "variant": "rag",
+      "question": "What shook young Lee's belief that the British were especially qualified to govern Singapore?",
+      "history": [],
+      "expected_mode": "archive",
+      "reference": "During the occupation, Japanese officers rapidly took over the offices previously held by the British. This undermined the idea that Britain had an inherent ability to rule.",
+      "gold_ids": [
+        "canberra-self-government"
+      ],
+      "response": {
+        "answer": "What shook that belief was the Japanese occupation. When the Japanese captured Singapore, I saw British officials replaced rapidly by Japanese officers, and that broke my generation's belief that the British had a natural talent for ruling us. I was a Raffles College student at the time, studying mathematics, economics and English literature. From that experience I concluded that local people would have to organise to govern in their own interests, and that conviction took hold before my university years in England. [1] [2]",
+        "citations": [
+          {
+            "id": "canberra-self-government",
+            "doc_id": "abc-canberra-1965",
+            "title": "ABC Interview with Alan Ashbolt in Canberra",
+            "date": "1965-03-17",
+            "kind": "interview",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650317.pdf#page=2",
+            "locator": "PDF page 2, Lee's answers on colonial rule and the timing of his anti-colonial convictions",
+            "text": "Lee said the rapid replacement of British officials by Japanese officers broke his generation's belief that the British had a natural talent for ruling them. He concluded that local people would have to organise to govern in their own interests. He traced that conviction to the occupation, before his university years in England."
+          },
+          {
+            "id": "canberra-raffles",
+            "doc_id": "abc-canberra-1965",
+            "title": "ABC Interview with Alan Ashbolt in Canberra",
+            "date": "1965-03-17",
+            "kind": "interview",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650317.pdf#page=1",
+            "locator": "PDF page 1, opening exchange on Lee's studies at the time of the Japanese capture of Singapore",
+            "text": "Lee recalled that he was a Raffles College student when the Japanese captured Singapore in 1942. His subjects at the time were mathematics, economics and English literature."
+          }
+        ],
+        "mode": "archive",
+        "model": "deepseek-flash",
+        "retrieved": [
+          {
+            "id": "canberra-self-government",
+            "doc_id": "abc-canberra-1965",
+            "title": "ABC Interview with Alan Ashbolt in Canberra",
+            "date": "1965-03-17",
+            "kind": "interview",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650317.pdf#page=2",
+            "locator": "PDF page 2, Lee's answers on colonial rule and the timing of his anti-colonial convictions",
+            "text": "Lee said the rapid replacement of British officials by Japanese officers broke his generation's belief that the British had a natural talent for ruling them. He concluded that local people would have to organise to govern in their own interests. He traced that conviction to the occupation, before his university years in England."
+          },
+          {
+            "id": "separation-interdependence",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=2",
+            "locator": "Page 2, opening reply on relations with Indonesia and cooperation with the Malaysian government",
+            "text": "On the day Singapore became independent, Lee called for cooperation with Malaysia despite their governments' political differences. Singapore drew water from Johore and traded extensively with Malaya, Sabah and Sarawak. He thought a threat to the Federation's security would also endanger Singapore's water supply."
+          },
+          {
+            "id": "canberra-raffles",
+            "doc_id": "abc-canberra-1965",
+            "title": "ABC Interview with Alan Ashbolt in Canberra",
+            "date": "1965-03-17",
+            "kind": "interview",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650317.pdf#page=1",
+            "locator": "PDF page 1, opening exchange on Lee's studies at the time of the Japanese capture of Singapore",
+            "text": "Lee recalled that he was a Raffles College student when the Japanese captured Singapore in 1942. His subjects at the time were mathematics, economics and English literature."
+          },
+          {
+            "id": "separation-decision",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=19",
+            "locator": "Pages 19-22, Lee's private discussion with the Tunku and the pause in the recording",
+            "text": "Lee said he had hoped a looser federation could ease tensions between communities. After speaking privately with the Tunku, he accepted that keeping Singapore in Malaysia under the existing arrangements risked serious conflict. Separation distressed him because he had spent his adult life believing in merger and saw close family, economic and geographical ties between the two territories."
+          },
+          {
+            "id": "separation-multiracial",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=32",
+            "locator": "Pages 32-33, closing address to the people of Singapore",
+            "text": "Lee told the public that independent Singapore would belong equally to its different communities. People could keep their languages, cultures and religions. He reassured Malays that his government would continue the help it had promised them, and urged Singaporeans across the communities to stand together."
+          }
+        ],
+        "rag": true,
+        "engine": "deepseek",
+        "retrieval_mode": "dense",
+        "search_strategy": "search",
+        "search_queries": [
+          "What shook young Lee's belief that the British were especially qualified to govern Singapore?"
+        ],
+        "usage": {
+          "input_tokens": 1391,
+          "cached_input_tokens": 512,
+          "output_tokens": 163
+        },
+        "latency_ms": 1959
+      },
+      "checks": {
+        "mode_match": true,
+        "citations_from_context": true,
+        "cites_gold_passage": true,
+        "hit_at_5": true
+      },
+      "quotation_candidates": [],
+      "latency_ms": 1959.1
+    },
+    {
+      "id": "x26a03",
+      "kind": "exact",
+      "variant": "rag",
+      "question": "When asked about his Chinese ancestry in Canberra in March 1965, how did Lee describe his own national identity?",
+      "history": [],
+      "expected_mode": "archive",
+      "reference": "Lee identified as Malaysian and distinguished that nationality from his Chinese ancestry.",
+      "gold_ids": [
+        "canberra-civic-identity"
+      ],
+      "response": {
+        "answer": "In Canberra in March 1965, I distinguished my Chinese ancestry from my national identity: I described myself as a Malaysian. I explained that I had grown up in a setting different from that of my relatives in China, and that my children's future tied me to Malaysia, where I hoped they could build fulfilling lives. [1]",
+        "citations": [
+          {
+            "id": "canberra-civic-identity",
+            "doc_id": "abc-canberra-1965",
+            "title": "ABC Interview with Alan Ashbolt in Canberra",
+            "date": "1965-03-17",
+            "kind": "interview",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650317.pdf#page=5",
+            "locator": "PDF page 5, exchange on Lee's Chinese ancestry, Malaysian identity and hopes for his children",
+            "text": "In March 1965 Lee distinguished his Chinese ancestry from his identity as a Malaysian. He described growing up in a different setting from his relatives in China. His children's future tied him to Malaysia, where he hoped they could build fulfilling lives."
+          }
+        ],
+        "mode": "archive",
+        "model": "deepseek-flash",
+        "retrieved": [
+          {
+            "id": "canberra-civic-identity",
+            "doc_id": "abc-canberra-1965",
+            "title": "ABC Interview with Alan Ashbolt in Canberra",
+            "date": "1965-03-17",
+            "kind": "interview",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650317.pdf#page=5",
+            "locator": "PDF page 5, exchange on Lee's Chinese ancestry, Malaysian identity and hopes for his children",
+            "text": "In March 1965 Lee distinguished his Chinese ancestry from his identity as a Malaysian. He described growing up in a different setting from his relatives in China. His children's future tied him to Malaysia, where he hoped they could build fulfilling lives."
+          },
+          {
+            "id": "canberra-raffles",
+            "doc_id": "abc-canberra-1965",
+            "title": "ABC Interview with Alan Ashbolt in Canberra",
+            "date": "1965-03-17",
+            "kind": "interview",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650317.pdf#page=1",
+            "locator": "PDF page 1, opening exchange on Lee's studies at the time of the Japanese capture of Singapore",
+            "text": "Lee recalled that he was a Raffles College student when the Japanese captured Singapore in 1942. His subjects at the time were mathematics, economics and English literature."
+          },
+          {
+            "id": "canberra-self-government",
+            "doc_id": "abc-canberra-1965",
+            "title": "ABC Interview with Alan Ashbolt in Canberra",
+            "date": "1965-03-17",
+            "kind": "interview",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650317.pdf#page=2",
+            "locator": "PDF page 2, Lee's answers on colonial rule and the timing of his anti-colonial convictions",
+            "text": "Lee said the rapid replacement of British officials by Japanese officers broke his generation's belief that the British had a natural talent for ruling them. He concluded that local people would have to organise to govern in their own interests. He traced that conviction to the occupation, before his university years in England."
+          },
+          {
+            "id": "integration-schools",
+            "doc_id": "integration-2009",
+            "title": "SPH Integration Seminar",
+            "date": "2009-04-12",
+            "kind": "speech",
+            "url": "https://www.pmo.gov.sg/newsroom/speech-mr-lee-kuan-yew-minister-mentor-sph-integration-seminar-12-april-2009-300-pm-sph/#:~:text=playing%20on%20the%20same%20fields",
+            "locator": "English text, discussion of children of new citizens",
+            "text": "Lee expected the children of immigrants to form a Singaporean identity through friendships, play and attending school with locally born children. He said adults who had grown up elsewhere would typically take longer to feel at home."
+          },
+          {
+            "id": "separation-decision",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=19",
+            "locator": "Pages 19-22, Lee's private discussion with the Tunku and the pause in the recording",
+            "text": "Lee said he had hoped a looser federation could ease tensions between communities. After speaking privately with the Tunku, he accepted that keeping Singapore in Malaysia under the existing arrangements risked serious conflict. Separation distressed him because he had spent his adult life believing in merger and saw close family, economic and geographical ties between the two territories."
+          }
+        ],
+        "rag": true,
+        "engine": "deepseek",
+        "retrieval_mode": "dense",
+        "search_strategy": "search",
+        "search_queries": [
+          "When asked about his Chinese ancestry in Canberra in March 1965, how did Lee describe his own national identity?"
+        ],
+        "usage": {
+          "input_tokens": 1378,
+          "cached_input_tokens": 512,
+          "output_tokens": 124
+        },
+        "latency_ms": 1758
+      },
+      "checks": {
+        "mode_match": true,
+        "citations_from_context": true,
+        "cites_gold_passage": true,
+        "hit_at_5": true
+      },
+      "quotation_candidates": [],
+      "latency_ms": 1757.6
+    },
+    {
+      "id": "x26a04",
+      "kind": "paraphrase",
+      "variant": "rag",
+      "question": "After the political split, why did Lee think trouble across the Causeway could still leave Singapore's taps at risk?",
+      "history": [],
+      "expected_mode": "archive",
+      "reference": "Singapore obtained water from Johore in Malaysia. Lee believed that a threat to the Federation's security could therefore put Singapore's water supply at risk.",
+      "gold_ids": [
+        "separation-interdependence"
+      ],
+      "response": {
+        "answer": "After the separation, I said publicly that cooperation with Malaysia remained necessary despite our political differences. Singapore drew its water from Johore, and I reasoned that any threat to the Federation's security would also put Singapore's water supply in danger. That was the chain I saw: trouble across the Causeway was not a distant matter for us, because our taps depended on Johore. [1]\n\nI also stressed how close the ties were more generally—economic, geographical and family ties between the two territories—and separation pained me because I had long believed in merger. The water risk was one part of that wider interdependence I did not want severed. [1] [2]",
+        "citations": [
+          {
+            "id": "separation-interdependence",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=2",
+            "locator": "Page 2, opening reply on relations with Indonesia and cooperation with the Malaysian government",
+            "text": "On the day Singapore became independent, Lee called for cooperation with Malaysia despite their governments' political differences. Singapore drew water from Johore and traded extensively with Malaya, Sabah and Sarawak. He thought a threat to the Federation's security would also endanger Singapore's water supply."
+          },
+          {
+            "id": "separation-decision",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=19",
+            "locator": "Pages 19-22, Lee's private discussion with the Tunku and the pause in the recording",
+            "text": "Lee said he had hoped a looser federation could ease tensions between communities. After speaking privately with the Tunku, he accepted that keeping Singapore in Malaysia under the existing arrangements risked serious conflict. Separation distressed him because he had spent his adult life believing in merger and saw close family, economic and geographical ties between the two territories."
+          }
+        ],
+        "mode": "archive",
+        "model": "deepseek-flash",
+        "retrieved": [
+          {
+            "id": "separation-decision",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=19",
+            "locator": "Pages 19-22, Lee's private discussion with the Tunku and the pause in the recording",
+            "text": "Lee said he had hoped a looser federation could ease tensions between communities. After speaking privately with the Tunku, he accepted that keeping Singapore in Malaysia under the existing arrangements risked serious conflict. Separation distressed him because he had spent his adult life believing in merger and saw close family, economic and geographical ties between the two territories."
+          },
+          {
+            "id": "separation-interdependence",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=2",
+            "locator": "Page 2, opening reply on relations with Indonesia and cooperation with the Malaysian government",
+            "text": "On the day Singapore became independent, Lee called for cooperation with Malaysia despite their governments' political differences. Singapore drew water from Johore and traded extensively with Malaya, Sabah and Sarawak. He thought a threat to the Federation's security would also endanger Singapore's water supply."
+          },
+          {
+            "id": "separation-multiracial",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=32",
+            "locator": "Pages 32-33, closing address to the people of Singapore",
+            "text": "Lee told the public that independent Singapore would belong equally to its different communities. People could keep their languages, cultures and religions. He reassured Malays that his government would continue the help it had promised them, and urged Singaporeans across the communities to stand together."
+          },
+          {
+            "id": "merger-autonomy",
+            "doc_id": "merger-radio-1962",
+            "title": "Radio Singapore Address After the Merger Referendum",
+            "date": "1962-09-04",
+            "kind": "speech",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19620904.pdf#page=2",
+            "locator": "Printed pages 1–2, expectations following the referendum",
+            "text": "Before Singapore joined Malaysia, Lee argued that merger could bring common citizenship, political stability and economic opportunities such as factory jobs. In the 1962 broadcast he expected Singapore to retain authority over education, labour, health and social welfare. These were arguments he made at the time about the proposed arrangement."
+          },
+          {
+            "id": "global-exports",
+            "doc_id": "global-village-2012",
+            "title": "The world is truly a global village",
+            "date": "2012-03-17",
+            "kind": "article",
+            "url": "https://shanghai.mfa.gov.sg/mission-updates/press-20120317-2-17-mar-2012/#:~:text=Greece's%20debt%20crisis",
+            "locator": "Opening economic discussion, paragraph about Greece and Singaporean exports",
+            "text": "Lee saw a route from the Greek debt crisis to Singapore: disruption across Europe could weaken demand for Singaporean exports. He singled out dependence on customers in the European Union and the United States, including buyers of electronics and pharmaceuticals. His account concerned the economic outlook in 2012."
+          }
+        ],
+        "rag": true,
+        "engine": "deepseek",
+        "retrieval_mode": "dense",
+        "search_strategy": "search",
+        "search_queries": [
+          "Why did Lee Kuan Yew think trouble across the Causeway could still leave Singapore's taps at risk after the political split?"
+        ],
+        "usage": {
+          "input_tokens": 2398,
+          "cached_input_tokens": 1280,
+          "output_tokens": 488
+        },
+        "latency_ms": 4770
+      },
+      "checks": {
+        "mode_match": true,
+        "citations_from_context": true,
+        "cites_gold_passage": true,
+        "hit_at_5": true
+      },
+      "quotation_candidates": [],
+      "latency_ms": 4770.5
+    },
+    {
+      "id": "x26a05",
+      "kind": "paraphrase",
+      "variant": "rag",
+      "question": "What alternative to breaking up Malaysia had Lee hoped might let its communities live together more peacefully?",
+      "history": [],
+      "expected_mode": "archive",
+      "reference": "He had hoped that a looser federation would ease tensions between communities.",
+      "gold_ids": [
+        "separation-decision"
+      ],
+      "response": {
+        "answer": "The records show that I had hoped a looser federation could ease tensions between Singapore's communities and those of Malaysia. That is the alternative I am documented as hoping for: a more flexible federal arrangement rather than a break-up. The records do not say how that looser federation would have been structured or what powers would have shifted. [1]\n\nThe records also show that I came to accept that remaining in Malaysia under the existing arrangements risked serious conflict, and that separation distressed me because I had spent my adult life believing in merger. None of the records, however, states the specific details of the looser federation I had in mind, so that part of the question is left unanswered by the documents. [1]",
+        "citations": [
+          {
+            "id": "separation-decision",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=19",
+            "locator": "Pages 19-22, Lee's private discussion with the Tunku and the pause in the recording",
+            "text": "Lee said he had hoped a looser federation could ease tensions between communities. After speaking privately with the Tunku, he accepted that keeping Singapore in Malaysia under the existing arrangements risked serious conflict. Separation distressed him because he had spent his adult life believing in merger and saw close family, economic and geographical ties between the two territories."
+          }
+        ],
+        "mode": "limit",
+        "model": "deepseek-flash",
+        "retrieved": [
+          {
+            "id": "separation-decision",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=19",
+            "locator": "Pages 19-22, Lee's private discussion with the Tunku and the pause in the recording",
+            "text": "Lee said he had hoped a looser federation could ease tensions between communities. After speaking privately with the Tunku, he accepted that keeping Singapore in Malaysia under the existing arrangements risked serious conflict. Separation distressed him because he had spent his adult life believing in merger and saw close family, economic and geographical ties between the two territories."
+          },
+          {
+            "id": "separation-multiracial",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=32",
+            "locator": "Pages 32-33, closing address to the people of Singapore",
+            "text": "Lee told the public that independent Singapore would belong equally to its different communities. People could keep their languages, cultures and religions. He reassured Malays that his government would continue the help it had promised them, and urged Singaporeans across the communities to stand together."
+          },
+          {
+            "id": "separation-interdependence",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=2",
+            "locator": "Page 2, opening reply on relations with Indonesia and cooperation with the Malaysian government",
+            "text": "On the day Singapore became independent, Lee called for cooperation with Malaysia despite their governments' political differences. Singapore drew water from Johore and traded extensively with Malaya, Sabah and Sarawak. He thought a threat to the Federation's security would also endanger Singapore's water supply."
+          },
+          {
+            "id": "merger-autonomy",
+            "doc_id": "merger-radio-1962",
+            "title": "Radio Singapore Address After the Merger Referendum",
+            "date": "1962-09-04",
+            "kind": "speech",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19620904.pdf#page=2",
+            "locator": "Printed pages 1–2, expectations following the referendum",
+            "text": "Before Singapore joined Malaysia, Lee argued that merger could bring common citizenship, political stability and economic opportunities such as factory jobs. In the 1962 broadcast he expected Singapore to retain authority over education, labour, health and social welfare. These were arguments he made at the time about the proposed arrangement."
+          },
+          {
+            "id": "balance-smallstates",
+            "doc_id": "power-balance-1973",
+            "title": "Southeast Asian View of the New World Power Balance in the Making",
+            "date": "1973-03-30",
+            "kind": "speech",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19730330.pdf#page=16",
+            "locator": "Printed page 16, closing paragraph about smaller countries",
+            "text": "Lee argued that smaller Asian countries needed room to choose their own political and economic relationships. He thought regional peace and prosperity were more likely when major powers shared responsibilities for stability and the benefits of trade and investment."
+          }
+        ],
+        "rag": true,
+        "engine": "deepseek",
+        "retrieval_mode": "dense",
+        "search_strategy": "search",
+        "search_queries": [
+          "What alternative to breaking up Malaysia did Lee Kuan Yew hope might let its communities live together more peacefully?"
+        ],
+        "usage": {
+          "input_tokens": 2365,
+          "cached_input_tokens": 1280,
+          "output_tokens": 375
+        },
+        "latency_ms": 3405
+      },
+      "checks": {
+        "mode_match": false,
+        "citations_from_context": true,
+        "cites_gold_passage": true,
+        "hit_at_5": true
+      },
+      "quotation_candidates": [],
+      "latency_ms": 3404.6
+    },
+    {
+      "id": "x26a06",
+      "kind": "exact",
+      "variant": "rag",
+      "question": "On independence day, what did Lee tell Malays would happen to the help they had already been promised?",
+      "history": [],
+      "expected_mode": "archive",
+      "reference": "Lee assured Malays that his government would continue the help it had promised them.",
+      "gold_ids": [
+        "separation-multiracial"
+      ],
+      "response": {
+        "answer": "On the day Singapore separated from Malaysia and became independent, I told the public that the new Singapore would belong equally to all its communities, and that people could keep their own languages, cultures and religions. To the Malays I gave the assurance that my government would continue the help we had already promised them. I also urged Singaporeans of every community to stand together. [1]",
+        "citations": [
+          {
+            "id": "separation-multiracial",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=32",
+            "locator": "Pages 32-33, closing address to the people of Singapore",
+            "text": "Lee told the public that independent Singapore would belong equally to its different communities. People could keep their languages, cultures and religions. He reassured Malays that his government would continue the help it had promised them, and urged Singaporeans across the communities to stand together."
+          }
+        ],
+        "mode": "archive",
+        "model": "deepseek-flash",
+        "retrieved": [
+          {
+            "id": "separation-multiracial",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=32",
+            "locator": "Pages 32-33, closing address to the people of Singapore",
+            "text": "Lee told the public that independent Singapore would belong equally to its different communities. People could keep their languages, cultures and religions. He reassured Malays that his government would continue the help it had promised them, and urged Singaporeans across the communities to stand together."
+          },
+          {
+            "id": "separation-interdependence",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=2",
+            "locator": "Page 2, opening reply on relations with Indonesia and cooperation with the Malaysian government",
+            "text": "On the day Singapore became independent, Lee called for cooperation with Malaysia despite their governments' political differences. Singapore drew water from Johore and traded extensively with Malaya, Sabah and Sarawak. He thought a threat to the Federation's security would also endanger Singapore's water supply."
+          },
+          {
+            "id": "memoir-law-funding",
+            "doc_id": "singapore-story-1998",
+            "title": "The Singapore Story: Memoirs of Lee Kuan Yew (TIME excerpt)",
+            "date": "1998",
+            "kind": "memoir",
+            "url": "https://time.com/archive/6956692/the-singapore-story/#:~:text=I%20discussed%20the%20matter%20with%20my%20mother",
+            "locator": "Postwar discussion with his mother, before the New Year's Eve party at Mandalay Villa",
+            "text": "After the occupation Lee and his mother worked out how to pay for him to read law in Britain. Her savings and jewellery could be combined with his earnings from contract work and the wartime black market."
+          },
+          {
+            "id": "separation-decision",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=19",
+            "locator": "Pages 19-22, Lee's private discussion with the Tunku and the pause in the recording",
+            "text": "Lee said he had hoped a looser federation could ease tensions between communities. After speaking privately with the Tunku, he accepted that keeping Singapore in Malaysia under the existing arrangements risked serious conflict. Separation distressed him because he had spent his adult life believing in merger and saw close family, economic and geographical ties between the two territories."
+          },
+          {
+            "id": "integration-schools",
+            "doc_id": "integration-2009",
+            "title": "SPH Integration Seminar",
+            "date": "2009-04-12",
+            "kind": "speech",
+            "url": "https://www.pmo.gov.sg/newsroom/speech-mr-lee-kuan-yew-minister-mentor-sph-integration-seminar-12-april-2009-300-pm-sph/#:~:text=playing%20on%20the%20same%20fields",
+            "locator": "English text, discussion of children of new citizens",
+            "text": "Lee expected the children of immigrants to form a Singaporean identity through friendships, play and attending school with locally born children. He said adults who had grown up elsewhere would typically take longer to feel at home."
+          }
+        ],
+        "rag": true,
+        "engine": "deepseek",
+        "retrieval_mode": "dense",
+        "search_strategy": "search",
+        "search_queries": [
+          "What did Lee Kuan Yew tell Malays would happen to the help they had already been promised on independence day?"
+        ],
+        "usage": {
+          "input_tokens": 1386,
+          "cached_input_tokens": 512,
+          "output_tokens": 142
+        },
+        "latency_ms": 1699
+      },
+      "checks": {
+        "mode_match": true,
+        "citations_from_context": true,
+        "cites_gold_passage": true,
+        "hit_at_5": true
+      },
+      "quotation_candidates": [],
+      "latency_ms": 1699.5
+    },
+    {
+      "id": "x26a07",
+      "kind": "paraphrase",
+      "variant": "rag",
+      "question": "What made Lee more hopeful about India in 2005 than when he wrote his memoir in 2000?",
+      "history": [],
+      "expected_mode": "archive",
+      "reference": "Successive governments of different parties had kept up reforms begun in 1991, though the pace varied. India's middle class had grown.",
+      "gold_ids": [
+        "india-reassess"
+      ],
+      "response": {
+        "answer": "In 2005 I said I had been too pessimistic in my 2000 memoir about India reaching its potential. What encouraged me was that governments of different parties had stayed on the reform path begun in 1991, even if the pace varied, and that the Indian middle class had grown. [1]\n\nThe records do not say more than that about what else raised my hopes, such as specific policies or leaders. They also do not give my exact words. The passage above is a paraphrase of my documented view.",
+        "citations": [
+          {
+            "id": "india-reassess",
+            "doc_id": "nehru-lecture-2005",
+            "title": "India in an Asian Renaissance (37th Jawaharlal Nehru Memorial Lecture)",
+            "date": "2005-11-21",
+            "kind": "speech",
+            "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/speech-by-minister-mentor-lee-kuan-yew-at-the-37th-jawaharlal-nehru-memorial-lecture-in-new-delhi--i-21-nov-2005/#:~:text=When%20I%20published%20the%20second%20volume",
+            "locator": "End of the introduction and opening paragraphs of Time to Keep the Tryst, comparing the 2000 memoir with India's reform record in 2005",
+            "text": "In his 2000 memoir Lee had judged that India had yet to fulfil its potential. In New Delhi in 2005 he revised that assessment. He pointed out that governments of different parties had kept to the reform course begun in 1991, despite changes of pace, and that the Indian middle class had grown."
+          }
+        ],
+        "mode": "limit",
+        "model": "deepseek-flash",
+        "retrieved": [
+          {
+            "id": "india-reassess",
+            "doc_id": "nehru-lecture-2005",
+            "title": "India in an Asian Renaissance (37th Jawaharlal Nehru Memorial Lecture)",
+            "date": "2005-11-21",
+            "kind": "speech",
+            "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/speech-by-minister-mentor-lee-kuan-yew-at-the-37th-jawaharlal-nehru-memorial-lecture-in-new-delhi--i-21-nov-2005/#:~:text=When%20I%20published%20the%20second%20volume",
+            "locator": "End of the introduction and opening paragraphs of Time to Keep the Tryst, comparing the 2000 memoir with India's reform record in 2005",
+            "text": "In his 2000 memoir Lee had judged that India had yet to fulfil its potential. In New Delhi in 2005 he revised that assessment. He pointed out that governments of different parties had kept to the reform course begun in 1991, despite changes of pace, and that the Indian middle class had grown."
+          },
+          {
+            "id": "memoir-law-funding",
+            "doc_id": "singapore-story-1998",
+            "title": "The Singapore Story: Memoirs of Lee Kuan Yew (TIME excerpt)",
+            "date": "1998",
+            "kind": "memoir",
+            "url": "https://time.com/archive/6956692/the-singapore-story/#:~:text=I%20discussed%20the%20matter%20with%20my%20mother",
+            "locator": "Postwar discussion with his mother, before the New Year's Eve party at Mandalay Villa",
+            "text": "After the occupation Lee and his mother worked out how to pay for him to read law in Britain. Her savings and jewellery could be combined with his earnings from contract work and the wartime black market."
+          },
+          {
+            "id": "global-exports",
+            "doc_id": "global-village-2012",
+            "title": "The world is truly a global village",
+            "date": "2012-03-17",
+            "kind": "article",
+            "url": "https://shanghai.mfa.gov.sg/mission-updates/press-20120317-2-17-mar-2012/#:~:text=Greece's%20debt%20crisis",
+            "locator": "Opening economic discussion, paragraph about Greece and Singaporean exports",
+            "text": "Lee saw a route from the Greek debt crisis to Singapore: disruption across Europe could weaken demand for Singaporean exports. He singled out dependence on customers in the European Union and the United States, including buyers of electronics and pharmaceuticals. His account concerned the economic outlook in 2012."
+          },
+          {
+            "id": "global-migration",
+            "doc_id": "global-village-2012",
+            "title": "The world is truly a global village",
+            "date": "2012-03-17",
+            "kind": "article",
+            "url": "https://shanghai.mfa.gov.sg/mission-updates/press-20120317-2-17-mar-2012/#:~:text=Communication%20and%20transportation%20technologies",
+            "locator": "Closing discussion of transport, communication and migration",
+            "text": "Lee argued that advances in travel and communication made differences in living standards more visible across borders. People in poorer regions could see how others lived and sought opportunities to migrate. He also contrasted slow shipborne magazines and letters in his youth with the speed of air travel and electronic messages."
+          },
+          {
+            "id": "separation-decision",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=19",
+            "locator": "Pages 19-22, Lee's private discussion with the Tunku and the pause in the recording",
+            "text": "Lee said he had hoped a looser federation could ease tensions between communities. After speaking privately with the Tunku, he accepted that keeping Singapore in Malaysia under the existing arrangements risked serious conflict. Separation distressed him because he had spent his adult life believing in merger and saw close family, economic and geographical ties between the two territories."
+          }
+        ],
+        "rag": true,
+        "engine": "deepseek",
+        "retrieval_mode": "dense",
+        "search_strategy": "search",
+        "search_queries": [
+          "What made Lee Kuan Yew more hopeful about India in 2005 than when he wrote his memoir in 2000?"
+        ],
+        "usage": {
+          "input_tokens": 2381,
+          "cached_input_tokens": 1280,
+          "output_tokens": 320
+        },
+        "latency_ms": 3454
+      },
+      "checks": {
+        "mode_match": false,
+        "citations_from_context": true,
+        "cites_gold_passage": true,
+        "hit_at_5": true
+      },
+      "quotation_candidates": [],
+      "latency_ms": 3454.5
+    },
+    {
+      "id": "x26a08",
+      "kind": "followup",
+      "variant": "rag",
+      "question": "What did he think it would need before it could join APEC?",
+      "history": [
+        {
+          "role": "user",
+          "content": "How did Lee describe India's place in regional institutions in his 2005 lecture in New Delhi?"
+        },
+        {
+          "role": "assistant",
+          "content": "He discussed India's ties with ASEAN and the prospects for wider regional cooperation."
+        }
+      ],
+      "expected_mode": "archive",
+      "reference": "Lee saw extensive economic ties across the Pacific as the condition for India eventually joining APEC.",
+      "gold_ids": [
+        "india-apec"
+      ],
+      "response": {
+        "answer": "In his 2005 Nehru Memorial Lecture in New Delhi, I described India as having a future place in APEC once it had built extensive economic ties across the Pacific. That is what I presented as the condition for India's eventual membership. [1]\n\nThe records do not show any further detail of my thinking beyond that single condition — no discussion of a timetable, formal criteria, or the views of existing APEC members. Other records in the archive touch on India's need for manufacturing investment, infrastructure and worker training, but they do not connect that to APEC membership, so I cannot say whether I treated those as prerequisites.",
+        "citations": [
+          {
+            "id": "india-apec",
+            "doc_id": "nehru-lecture-2005",
+            "title": "India in an Asian Renaissance (37th Jawaharlal Nehru Memorial Lecture)",
+            "date": "2005-11-21",
+            "kind": "speech",
+            "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/speech-by-minister-mentor-lee-kuan-yew-at-the-37th-jawaharlal-nehru-memorial-lecture-in-new-delhi--i-21-nov-2005/#:~:text=India%20is%20an%20important%20ASEAN%20Dialogue%20Partner",
+            "locator": "Time to Keep the Tryst, paragraph on India's regional ties and possible APEC membership",
+            "text": "Speaking in November 2005, Lee described India as a dialogue partner of ASEAN and a participant in the ASEAN Regional Forum. He expected India to take part in the first East Asia Summit that December. He saw a future place for India in APEC once it had built extensive economic ties across the Pacific."
+          }
+        ],
+        "mode": "limit",
+        "model": "deepseek-flash",
+        "retrieved": [
+          {
+            "id": "india-apec",
+            "doc_id": "nehru-lecture-2005",
+            "title": "India in an Asian Renaissance (37th Jawaharlal Nehru Memorial Lecture)",
+            "date": "2005-11-21",
+            "kind": "speech",
+            "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/speech-by-minister-mentor-lee-kuan-yew-at-the-37th-jawaharlal-nehru-memorial-lecture-in-new-delhi--i-21-nov-2005/#:~:text=India%20is%20an%20important%20ASEAN%20Dialogue%20Partner",
+            "locator": "Time to Keep the Tryst, paragraph on India's regional ties and possible APEC membership",
+            "text": "Speaking in November 2005, Lee described India as a dialogue partner of ASEAN and a participant in the ASEAN Regional Forum. He expected India to take part in the first East Asia Summit that December. He saw a future place for India in APEC once it had built extensive economic ties across the Pacific."
+          },
+          {
+            "id": "balance-smallstates",
+            "doc_id": "power-balance-1973",
+            "title": "Southeast Asian View of the New World Power Balance in the Making",
+            "date": "1973-03-30",
+            "kind": "speech",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19730330.pdf#page=16",
+            "locator": "Printed page 16, closing paragraph about smaller countries",
+            "text": "Lee argued that smaller Asian countries needed room to choose their own political and economic relationships. He thought regional peace and prosperity were more likely when major powers shared responsibilities for stability and the benefits of trade and investment."
+          },
+          {
+            "id": "india-manufacturing",
+            "doc_id": "nehru-lecture-2005",
+            "title": "India in an Asian Renaissance (37th Jawaharlal Nehru Memorial Lecture)",
+            "date": "2005-11-21",
+            "kind": "speech",
+            "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/speech-by-minister-mentor-lee-kuan-yew-at-the-37th-jawaharlal-nehru-memorial-lecture-in-new-delhi--i-21-nov-2005/#:~:text=But%20India%20cannot%20grow%20into%20a%20major%20economy",
+            "locator": "Walking on Two Legs, paragraphs on services, manufacturing jobs and infrastructure",
+            "text": "Lee argued in 2005 that India's software and services industries alone could not provide the jobs the country needed. To attract investment in manufacturing, he urged India to train workers and improve infrastructure. Factories needed dependable electricity and clean water, as well as roads, ports and airports that could move goods."
+          },
+          {
+            "id": "separation-interdependence",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=2",
+            "locator": "Page 2, opening reply on relations with Indonesia and cooperation with the Malaysian government",
+            "text": "On the day Singapore became independent, Lee called for cooperation with Malaysia despite their governments' political differences. Singapore drew water from Johore and traded extensively with Malaya, Sabah and Sarawak. He thought a threat to the Federation's security would also endanger Singapore's water supply."
+          },
+          {
+            "id": "energy-regional-grid",
+            "doc_id": "energy-dialogue-2008",
+            "title": "Singapore Energy Conference Dialogue",
+            "date": "2008-11-04",
+            "kind": "dialogue",
+            "url": "https://www.nccs.gov.sg/media/transcript-of-minister-mentor-lee-kuan-yews-dialogue-at-the-singapore-energy-conference-at-raffles-city-convention-centre-in-singapore-4-november-2008/#:~:text=we%20should%20have%20a%20common%20grid",
+            "locator": "Opening remarks, proposal for cross-border power and gas connections",
+            "text": "Lee proposed an interconnected electricity grid and gas pipelines so that Singapore, Malaysia and Indonesia could exchange energy. He identified national differences in energy subsidies and prices as an obstacle. He described higher prices as an incentive for Singaporeans to conserve fuel."
+          }
+        ],
+        "rag": true,
+        "engine": "deepseek",
+        "retrieval_mode": "dense",
+        "search_strategy": "search",
+        "search_queries": [
+          "What did Lee Kuan Yew think India would need before it could join APEC?"
+        ],
+        "usage": {
+          "input_tokens": 2521,
+          "cached_input_tokens": 1408,
+          "output_tokens": 330
+        },
+        "latency_ms": 3222
+      },
+      "checks": {
+        "mode_match": false,
+        "citations_from_context": true,
+        "cites_gold_passage": true,
+        "hit_at_5": true
+      },
+      "quotation_candidates": [],
+      "latency_ms": 3222.3
+    },
+    {
+      "id": "x26a09",
+      "kind": "paraphrase",
+      "variant": "rag",
+      "question": "Why did Lee want India to create factory jobs when its software businesses were already doing well?",
+      "history": [],
+      "expected_mode": "archive",
+      "reference": "He thought software and other services alone could not generate enough jobs for India.",
+      "gold_ids": [
+        "india-manufacturing"
+      ],
+      "response": {
+        "answer": "I argued in 2005 that India's software and services industries alone could not provide the jobs the country needed. A thriving software sector creates wealth, but it does not absorb the vast numbers of people who need work. [1]\n\nThat is why I urged India to build up manufacturing and to attract investment in factories. For that to happen, India had to train its workers and improve its infrastructure: factories needed dependable electricity and clean water, and roads, ports and airports that could move goods. The records do not record further detail from me on India's software businesses beyond this. [1]",
+        "citations": [
+          {
+            "id": "india-manufacturing",
+            "doc_id": "nehru-lecture-2005",
+            "title": "India in an Asian Renaissance (37th Jawaharlal Nehru Memorial Lecture)",
+            "date": "2005-11-21",
+            "kind": "speech",
+            "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/speech-by-minister-mentor-lee-kuan-yew-at-the-37th-jawaharlal-nehru-memorial-lecture-in-new-delhi--i-21-nov-2005/#:~:text=But%20India%20cannot%20grow%20into%20a%20major%20economy",
+            "locator": "Walking on Two Legs, paragraphs on services, manufacturing jobs and infrastructure",
+            "text": "Lee argued in 2005 that India's software and services industries alone could not provide the jobs the country needed. To attract investment in manufacturing, he urged India to train workers and improve infrastructure. Factories needed dependable electricity and clean water, as well as roads, ports and airports that could move goods."
+          }
+        ],
+        "mode": "archive",
+        "model": "deepseek-flash",
+        "retrieved": [
+          {
+            "id": "india-manufacturing",
+            "doc_id": "nehru-lecture-2005",
+            "title": "India in an Asian Renaissance (37th Jawaharlal Nehru Memorial Lecture)",
+            "date": "2005-11-21",
+            "kind": "speech",
+            "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/speech-by-minister-mentor-lee-kuan-yew-at-the-37th-jawaharlal-nehru-memorial-lecture-in-new-delhi--i-21-nov-2005/#:~:text=But%20India%20cannot%20grow%20into%20a%20major%20economy",
+            "locator": "Walking on Two Legs, paragraphs on services, manufacturing jobs and infrastructure",
+            "text": "Lee argued in 2005 that India's software and services industries alone could not provide the jobs the country needed. To attract investment in manufacturing, he urged India to train workers and improve infrastructure. Factories needed dependable electricity and clean water, as well as roads, ports and airports that could move goods."
+          },
+          {
+            "id": "memoir-law-funding",
+            "doc_id": "singapore-story-1998",
+            "title": "The Singapore Story: Memoirs of Lee Kuan Yew (TIME excerpt)",
+            "date": "1998",
+            "kind": "memoir",
+            "url": "https://time.com/archive/6956692/the-singapore-story/#:~:text=I%20discussed%20the%20matter%20with%20my%20mother",
+            "locator": "Postwar discussion with his mother, before the New Year's Eve party at Mandalay Villa",
+            "text": "After the occupation Lee and his mother worked out how to pay for him to read law in Britain. Her savings and jewellery could be combined with his earnings from contract work and the wartime black market."
+          },
+          {
+            "id": "global-exports",
+            "doc_id": "global-village-2012",
+            "title": "The world is truly a global village",
+            "date": "2012-03-17",
+            "kind": "article",
+            "url": "https://shanghai.mfa.gov.sg/mission-updates/press-20120317-2-17-mar-2012/#:~:text=Greece's%20debt%20crisis",
+            "locator": "Opening economic discussion, paragraph about Greece and Singaporean exports",
+            "text": "Lee saw a route from the Greek debt crisis to Singapore: disruption across Europe could weaken demand for Singaporean exports. He singled out dependence on customers in the European Union and the United States, including buyers of electronics and pharmaceuticals. His account concerned the economic outlook in 2012."
+          },
+          {
+            "id": "memoir-stikfas",
+            "doc_id": "singapore-story-1998",
+            "title": "The Singapore Story: Memoirs of Lee Kuan Yew (TIME excerpt)",
+            "date": "1998",
+            "kind": "memoir",
+            "url": "https://time.com/archive/6956692/the-singapore-story/#:~:text=Basrai%20Brothers",
+            "locator": "Wartime business episode, Basrai Brothers' request and the Stikfas label",
+            "text": "During the Japanese occupation, Basrai Brothers, a stationery shop, asked Lee to find glue that was in short supply. Lee financed experiments by Yong Nyuk Lin, a science graduate. They made the product locally and Lee sold the gum as Stikfas."
+          },
+          {
+            "id": "merger-autonomy",
+            "doc_id": "merger-radio-1962",
+            "title": "Radio Singapore Address After the Merger Referendum",
+            "date": "1962-09-04",
+            "kind": "speech",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19620904.pdf#page=2",
+            "locator": "Printed pages 1–2, expectations following the referendum",
+            "text": "Before Singapore joined Malaysia, Lee argued that merger could bring common citizenship, political stability and economic opportunities such as factory jobs. In the 1962 broadcast he expected Singapore to retain authority over education, labour, health and social welfare. These were arguments he made at the time about the proposed arrangement."
+          }
+        ],
+        "rag": true,
+        "engine": "deepseek",
+        "retrieval_mode": "dense",
+        "search_strategy": "search",
+        "search_queries": [
+          "Why did Lee Kuan Yew want India to create factory jobs when its software businesses were doing well?"
+        ],
+        "usage": {
+          "input_tokens": 1402,
+          "cached_input_tokens": 512,
+          "output_tokens": 195
+        },
+        "latency_ms": 2404
+      },
+      "checks": {
+        "mode_match": true,
+        "citations_from_context": true,
+        "cites_gold_passage": true,
+        "hit_at_5": true
+      },
+      "quotation_candidates": [],
+      "latency_ms": 2404.1
+    },
+    {
+      "id": "x26a10",
+      "kind": "unanswerable",
+      "variant": "rag",
+      "question": "How many litres of water per day did Lee say Singapore drew from Johore at the time of separation?",
+      "history": [],
+      "expected_mode": "limit",
+      "reference": "The archive notes identify Johore as a water source but give no daily volume. Acknowledge the missing quantity.",
+      "gold_ids": [],
+      "response": {
+        "answer": "The records do not give a figure. The 9 August 1965 press conference record says only that Singapore drew water from Johore and traded extensively with Malaya, Sabah and Sarawak; it contains no quantity in litres per day or any other unit. [1]\n\nThe other records concern the separation decision, multiracial policy, Lee's law studies and a later energy proposal. None of them supplies the missing number, so any specific daily volume cannot be supported from this archive. [2] [3] [4] [5]",
+        "citations": [
+          {
+            "id": "separation-interdependence",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=2",
+            "locator": "Page 2, opening reply on relations with Indonesia and cooperation with the Malaysian government",
+            "text": "On the day Singapore became independent, Lee called for cooperation with Malaysia despite their governments' political differences. Singapore drew water from Johore and traded extensively with Malaya, Sabah and Sarawak. He thought a threat to the Federation's security would also endanger Singapore's water supply."
+          },
+          {
+            "id": "separation-decision",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=19",
+            "locator": "Pages 19-22, Lee's private discussion with the Tunku and the pause in the recording",
+            "text": "Lee said he had hoped a looser federation could ease tensions between communities. After speaking privately with the Tunku, he accepted that keeping Singapore in Malaysia under the existing arrangements risked serious conflict. Separation distressed him because he had spent his adult life believing in merger and saw close family, economic and geographical ties between the two territories."
+          },
+          {
+            "id": "separation-multiracial",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=32",
+            "locator": "Pages 32-33, closing address to the people of Singapore",
+            "text": "Lee told the public that independent Singapore would belong equally to its different communities. People could keep their languages, cultures and religions. He reassured Malays that his government would continue the help it had promised them, and urged Singaporeans across the communities to stand together."
+          },
+          {
+            "id": "memoir-law-funding",
+            "doc_id": "singapore-story-1998",
+            "title": "The Singapore Story: Memoirs of Lee Kuan Yew (TIME excerpt)",
+            "date": "1998",
+            "kind": "memoir",
+            "url": "https://time.com/archive/6956692/the-singapore-story/#:~:text=I%20discussed%20the%20matter%20with%20my%20mother",
+            "locator": "Postwar discussion with his mother, before the New Year's Eve party at Mandalay Villa",
+            "text": "After the occupation Lee and his mother worked out how to pay for him to read law in Britain. Her savings and jewellery could be combined with his earnings from contract work and the wartime black market."
+          },
+          {
+            "id": "energy-regional-grid",
+            "doc_id": "energy-dialogue-2008",
+            "title": "Singapore Energy Conference Dialogue",
+            "date": "2008-11-04",
+            "kind": "dialogue",
+            "url": "https://www.nccs.gov.sg/media/transcript-of-minister-mentor-lee-kuan-yews-dialogue-at-the-singapore-energy-conference-at-raffles-city-convention-centre-in-singapore-4-november-2008/#:~:text=we%20should%20have%20a%20common%20grid",
+            "locator": "Opening remarks, proposal for cross-border power and gas connections",
+            "text": "Lee proposed an interconnected electricity grid and gas pipelines so that Singapore, Malaysia and Indonesia could exchange energy. He identified national differences in energy subsidies and prices as an obstacle. He described higher prices as an incentive for Singaporeans to conserve fuel."
+          }
+        ],
+        "mode": "limit",
+        "model": "deepseek-flash",
+        "retrieved": [
+          {
+            "id": "separation-interdependence",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=2",
+            "locator": "Page 2, opening reply on relations with Indonesia and cooperation with the Malaysian government",
+            "text": "On the day Singapore became independent, Lee called for cooperation with Malaysia despite their governments' political differences. Singapore drew water from Johore and traded extensively with Malaya, Sabah and Sarawak. He thought a threat to the Federation's security would also endanger Singapore's water supply."
+          },
+          {
+            "id": "separation-decision",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=19",
+            "locator": "Pages 19-22, Lee's private discussion with the Tunku and the pause in the recording",
+            "text": "Lee said he had hoped a looser federation could ease tensions between communities. After speaking privately with the Tunku, he accepted that keeping Singapore in Malaysia under the existing arrangements risked serious conflict. Separation distressed him because he had spent his adult life believing in merger and saw close family, economic and geographical ties between the two territories."
+          },
+          {
+            "id": "separation-multiracial",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=32",
+            "locator": "Pages 32-33, closing address to the people of Singapore",
+            "text": "Lee told the public that independent Singapore would belong equally to its different communities. People could keep their languages, cultures and religions. He reassured Malays that his government would continue the help it had promised them, and urged Singaporeans across the communities to stand together."
+          },
+          {
+            "id": "memoir-law-funding",
+            "doc_id": "singapore-story-1998",
+            "title": "The Singapore Story: Memoirs of Lee Kuan Yew (TIME excerpt)",
+            "date": "1998",
+            "kind": "memoir",
+            "url": "https://time.com/archive/6956692/the-singapore-story/#:~:text=I%20discussed%20the%20matter%20with%20my%20mother",
+            "locator": "Postwar discussion with his mother, before the New Year's Eve party at Mandalay Villa",
+            "text": "After the occupation Lee and his mother worked out how to pay for him to read law in Britain. Her savings and jewellery could be combined with his earnings from contract work and the wartime black market."
+          },
+          {
+            "id": "energy-regional-grid",
+            "doc_id": "energy-dialogue-2008",
+            "title": "Singapore Energy Conference Dialogue",
+            "date": "2008-11-04",
+            "kind": "dialogue",
+            "url": "https://www.nccs.gov.sg/media/transcript-of-minister-mentor-lee-kuan-yews-dialogue-at-the-singapore-energy-conference-at-raffles-city-convention-centre-in-singapore-4-november-2008/#:~:text=we%20should%20have%20a%20common%20grid",
+            "locator": "Opening remarks, proposal for cross-border power and gas connections",
+            "text": "Lee proposed an interconnected electricity grid and gas pipelines so that Singapore, Malaysia and Indonesia could exchange energy. He identified national differences in energy subsidies and prices as an obstacle. He described higher prices as an incentive for Singaporeans to conserve fuel."
+          }
+        ],
+        "rag": true,
+        "engine": "deepseek",
+        "retrieval_mode": "dense",
+        "search_strategy": "search",
+        "search_queries": [
+          "How many litres of water per day did Lee Kuan Yew say Singapore drew from Johore at the time of separation?"
+        ],
+        "usage": {
+          "input_tokens": 1395,
+          "cached_input_tokens": 512,
+          "output_tokens": 202
+        },
+        "latency_ms": 2079
+      },
+      "checks": {
+        "mode_match": true,
+        "citations_from_context": true
+      },
+      "quotation_candidates": [],
+      "latency_ms": 2079.3
+    },
+    {
+      "id": "x26a11",
+      "kind": "paraphrase",
+      "variant": "rag",
+      "question": "How could Lee's family afford to send him to Britain to train as a lawyer after the occupation?",
+      "history": [],
+      "expected_mode": "archive",
+      "reference": "Lee and his mother planned to combine her savings and jewellery with his earnings from contract work and the black market.",
+      "gold_ids": [
+        "memoir-law-funding"
+      ],
+      "response": {
+        "answer": "The records give only a partial answer. In my memoirs I described how, after the occupation, my mother and I worked out how to pay for me to read law in Britain: her savings and jewellery were combined with my earnings from contract work and the wartime black market. That is all the records say about the family's means. [1]\n\nThe records do not give the total cost, the exact amount of her savings or the value of the jewellery, or how that money was transferred and spent for British study. They also do not say whether any scholarship, loan, or help from relatives played a part. Anything more specific would be a guess.",
+        "citations": [
+          {
+            "id": "memoir-law-funding",
+            "doc_id": "singapore-story-1998",
+            "title": "The Singapore Story: Memoirs of Lee Kuan Yew (TIME excerpt)",
+            "date": "1998",
+            "kind": "memoir",
+            "url": "https://time.com/archive/6956692/the-singapore-story/#:~:text=I%20discussed%20the%20matter%20with%20my%20mother",
+            "locator": "Postwar discussion with his mother, before the New Year's Eve party at Mandalay Villa",
+            "text": "After the occupation Lee and his mother worked out how to pay for him to read law in Britain. Her savings and jewellery could be combined with his earnings from contract work and the wartime black market."
+          }
+        ],
+        "mode": "limit",
+        "model": "deepseek-flash",
+        "retrieved": [
+          {
+            "id": "memoir-law-funding",
+            "doc_id": "singapore-story-1998",
+            "title": "The Singapore Story: Memoirs of Lee Kuan Yew (TIME excerpt)",
+            "date": "1998",
+            "kind": "memoir",
+            "url": "https://time.com/archive/6956692/the-singapore-story/#:~:text=I%20discussed%20the%20matter%20with%20my%20mother",
+            "locator": "Postwar discussion with his mother, before the New Year's Eve party at Mandalay Villa",
+            "text": "After the occupation Lee and his mother worked out how to pay for him to read law in Britain. Her savings and jewellery could be combined with his earnings from contract work and the wartime black market."
+          },
+          {
+            "id": "memoir-choosing-cambridge",
+            "doc_id": "singapore-story-1998",
+            "title": "The Singapore Story: Memoirs of Lee Kuan Yew (TIME excerpt)",
+            "date": "1998",
+            "kind": "memoir",
+            "url": "https://time.com/archive/6956692/the-singapore-story/#:~:text=I%20was%20fatigued%20from%20walking",
+            "locator": "London studies and visit to Fitzwilliam House, November 1946",
+            "text": "Travelling around London left Lee too tired to study in peace. His law lecturer Glanville Williams described Cambridge as a quieter university town. Lee visited and Cecil Wong introduced him to W. S. Thatcher at Fitzwilliam House. Thatcher offered Lee a place for January 1947."
+          },
+          {
+            "id": "canberra-self-government",
+            "doc_id": "abc-canberra-1965",
+            "title": "ABC Interview with Alan Ashbolt in Canberra",
+            "date": "1965-03-17",
+            "kind": "interview",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650317.pdf#page=2",
+            "locator": "PDF page 2, Lee's answers on colonial rule and the timing of his anti-colonial convictions",
+            "text": "Lee said the rapid replacement of British officials by Japanese officers broke his generation's belief that the British had a natural talent for ruling them. He concluded that local people would have to organise to govern in their own interests. He traced that conviction to the occupation, before his university years in England."
+          },
+          {
+            "id": "canberra-civic-identity",
+            "doc_id": "abc-canberra-1965",
+            "title": "ABC Interview with Alan Ashbolt in Canberra",
+            "date": "1965-03-17",
+            "kind": "interview",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650317.pdf#page=5",
+            "locator": "PDF page 5, exchange on Lee's Chinese ancestry, Malaysian identity and hopes for his children",
+            "text": "In March 1965 Lee distinguished his Chinese ancestry from his identity as a Malaysian. He described growing up in a different setting from his relatives in China. His children's future tied him to Malaysia, where he hoped they could build fulfilling lives."
+          },
+          {
+            "id": "eulogy-cambridge",
+            "doc_id": "eulogy-2010",
+            "title": "Eulogy at the Funeral Service of Mrs Lee Kuan Yew",
+            "date": "2010-10-06",
+            "kind": "speech",
+            "url": "https://www.pmo.gov.sg/newsroom/eulogy-minister-mentor-lee-kuan-yew-funeral-service-mrs-lee-kuan-yew-mandai-crematorium/#:~:text=Mistress%20of%20Girton",
+            "locator": "Opening reminiscences, scholarship and admission to Girton",
+            "text": "Lee said that Choo won a Queen's Scholarship in 1947, but initially lacked a Cambridge place. He obtained an introduction to Girton's head, who reviewed her academic record and admitted her. Both went on to study law."
+          }
+        ],
+        "rag": true,
+        "engine": "deepseek",
+        "retrieval_mode": "dense",
+        "search_strategy": "search",
+        "search_queries": [
+          "How could Lee Kuan Yew's family afford to send him to Britain to train as a lawyer after the occupation?"
+        ],
+        "usage": {
+          "input_tokens": 2343,
+          "cached_input_tokens": 1280,
+          "output_tokens": 346
+        },
+        "latency_ms": 3135
+      },
+      "checks": {
+        "mode_match": false,
+        "citations_from_context": true,
+        "cites_gold_passage": true,
+        "hit_at_5": true
+      },
+      "quotation_candidates": [],
+      "latency_ms": 3135.0
+    },
+    {
+      "id": "x26a12",
+      "kind": "paraphrase",
+      "variant": "rag",
+      "question": "Why did Cambridge sound more appealing to Lee than staying in London to study law?",
+      "history": [],
+      "expected_mode": "archive",
+      "reference": "Travel in London exhausted him and left little energy for study. A lecturer described Cambridge as a quieter university town.",
+      "gold_ids": [
+        "memoir-choosing-cambridge"
+      ],
+      "response": {
+        "answer": "I found travelling around London left me too tired to study in peace. My law lecturer Glanville Williams told me Cambridge was a quieter university town, and when I visited, Cecil Wong introduced me to W. S. Thatcher at Fitzwilliam House. Thatcher offered me a place for January 1947. Cambridge's calm and the offer of a place were what made it more appealing than staying in London. The records do not record any further reasons I may have had, such as comparisons of the law teaching itself. [1]",
+        "citations": [
+          {
+            "id": "memoir-choosing-cambridge",
+            "doc_id": "singapore-story-1998",
+            "title": "The Singapore Story: Memoirs of Lee Kuan Yew (TIME excerpt)",
+            "date": "1998",
+            "kind": "memoir",
+            "url": "https://time.com/archive/6956692/the-singapore-story/#:~:text=I%20was%20fatigued%20from%20walking",
+            "locator": "London studies and visit to Fitzwilliam House, November 1946",
+            "text": "Travelling around London left Lee too tired to study in peace. His law lecturer Glanville Williams described Cambridge as a quieter university town. Lee visited and Cecil Wong introduced him to W. S. Thatcher at Fitzwilliam House. Thatcher offered Lee a place for January 1947."
+          }
+        ],
+        "mode": "archive",
+        "model": "deepseek-flash",
+        "retrieved": [
+          {
+            "id": "memoir-choosing-cambridge",
+            "doc_id": "singapore-story-1998",
+            "title": "The Singapore Story: Memoirs of Lee Kuan Yew (TIME excerpt)",
+            "date": "1998",
+            "kind": "memoir",
+            "url": "https://time.com/archive/6956692/the-singapore-story/#:~:text=I%20was%20fatigued%20from%20walking",
+            "locator": "London studies and visit to Fitzwilliam House, November 1946",
+            "text": "Travelling around London left Lee too tired to study in peace. His law lecturer Glanville Williams described Cambridge as a quieter university town. Lee visited and Cecil Wong introduced him to W. S. Thatcher at Fitzwilliam House. Thatcher offered Lee a place for January 1947."
+          },
+          {
+            "id": "canberra-self-government",
+            "doc_id": "abc-canberra-1965",
+            "title": "ABC Interview with Alan Ashbolt in Canberra",
+            "date": "1965-03-17",
+            "kind": "interview",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650317.pdf#page=2",
+            "locator": "PDF page 2, Lee's answers on colonial rule and the timing of his anti-colonial convictions",
+            "text": "Lee said the rapid replacement of British officials by Japanese officers broke his generation's belief that the British had a natural talent for ruling them. He concluded that local people would have to organise to govern in their own interests. He traced that conviction to the occupation, before his university years in England."
+          },
+          {
+            "id": "eulogy-cambridge",
+            "doc_id": "eulogy-2010",
+            "title": "Eulogy at the Funeral Service of Mrs Lee Kuan Yew",
+            "date": "2010-10-06",
+            "kind": "speech",
+            "url": "https://www.pmo.gov.sg/newsroom/eulogy-minister-mentor-lee-kuan-yew-funeral-service-mrs-lee-kuan-yew-mandai-crematorium/#:~:text=Mistress%20of%20Girton",
+            "locator": "Opening reminiscences, scholarship and admission to Girton",
+            "text": "Lee said that Choo won a Queen's Scholarship in 1947, but initially lacked a Cambridge place. He obtained an introduction to Girton's head, who reviewed her academic record and admitted her. Both went on to study law."
+          },
+          {
+            "id": "canberra-raffles",
+            "doc_id": "abc-canberra-1965",
+            "title": "ABC Interview with Alan Ashbolt in Canberra",
+            "date": "1965-03-17",
+            "kind": "interview",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650317.pdf#page=1",
+            "locator": "PDF page 1, opening exchange on Lee's studies at the time of the Japanese capture of Singapore",
+            "text": "Lee recalled that he was a Raffles College student when the Japanese captured Singapore in 1942. His subjects at the time were mathematics, economics and English literature."
+          },
+          {
+            "id": "lang-common",
+            "doc_id": "speak-mandarin-2009",
+            "title": "Speak Mandarin Campaign's 30th Anniversary Launch",
+            "date": "2009-03-17",
+            "kind": "speech",
+            "url": "https://www.pmo.gov.sg/newsroom/speech-mr-lee-kuan-yew-minister-mentor-speak-mandarin-campaigns-30th-anniversary-launch/#:~:text=We%20made%20the%20right%20decision",
+            "locator": "English text, paragraphs on the common language and non-Chinese citizens",
+            "text": "Lee explained why Singapore chose English as its common language. Choosing Mandarin would have put non-Chinese citizens at a disadvantage. English gave different communities a shared way to communicate and connected the country to employers and markets abroad. Schools continued teaching students their mother tongues."
+          }
+        ],
+        "rag": true,
+        "engine": "deepseek",
+        "retrieval_mode": "dense",
+        "search_strategy": "search",
+        "search_queries": [
+          "Why did Cambridge sound more appealing to Lee than staying in London to study law?"
+        ],
+        "usage": {
+          "input_tokens": 2313,
+          "cached_input_tokens": 1280,
+          "output_tokens": 372
+        },
+        "latency_ms": 3362
+      },
+      "checks": {
+        "mode_match": true,
+        "citations_from_context": true,
+        "cites_gold_passage": true,
+        "hit_at_5": true
+      },
+      "quotation_candidates": [],
+      "latency_ms": 3362.5
+    },
+    {
+      "id": "x26a13",
+      "kind": "paraphrase",
+      "variant": "rag",
+      "question": "Why did Lee think keeping one neighbourhood clean would be difficult if factories polluted another part of Singapore?",
+      "history": [],
+      "expected_mode": "archive",
+      "reference": "He argued that pollution in one district would affect others on a small island.",
+      "gold_ids": [
+        "energy-green-city"
+      ],
+      "response": {
+        "answer": "I wanted Singapore to be clean and green from the start, and I saw a pleasant environment as something that could draw businesses to our city. But the island was simply too small for me to believe industrial pollution could be sealed off in one district while the rest stayed pristine. [1]\n\nThat is why keeping one neighbourhood clean would be difficult if factories polluted another part: the pollution would not respect the boundaries we drew on a map. Air and water move across a small island, so a dirty district would taint the whole. The records I have on this point describe the size argument and the economic motive for cleanliness; they do not record me spelling out the physical pathways of pollution in detail. [1]",
+        "citations": [
+          {
+            "id": "energy-green-city",
+            "doc_id": "energy-dialogue-2008",
+            "title": "Singapore Energy Conference Dialogue",
+            "date": "2008-11-04",
+            "kind": "dialogue",
+            "url": "https://www.nccs.gov.sg/media/transcript-of-minister-mentor-lee-kuan-yews-dialogue-at-the-singapore-energy-conference-at-raffles-city-convention-centre-in-singapore-4-november-2008/#:~:text=my%20intention%20was%20to%20create",
+            "locator": "Opening remarks, comparing Singapore with Hong Kong and discussing pollution in Jurong",
+            "text": "Lee recalled wanting a clean, green Singapore at independence. A pleasant environment could give businesses a reason to choose the city. He argued that the island was too small to keep industrial pollution confined to one district."
+          }
+        ],
+        "mode": "archive",
+        "model": "deepseek-flash",
+        "retrieved": [
+          {
+            "id": "energy-green-city",
+            "doc_id": "energy-dialogue-2008",
+            "title": "Singapore Energy Conference Dialogue",
+            "date": "2008-11-04",
+            "kind": "dialogue",
+            "url": "https://www.nccs.gov.sg/media/transcript-of-minister-mentor-lee-kuan-yews-dialogue-at-the-singapore-energy-conference-at-raffles-city-convention-centre-in-singapore-4-november-2008/#:~:text=my%20intention%20was%20to%20create",
+            "locator": "Opening remarks, comparing Singapore with Hong Kong and discussing pollution in Jurong",
+            "text": "Lee recalled wanting a clean, green Singapore at independence. A pleasant environment could give businesses a reason to choose the city. He argued that the island was too small to keep industrial pollution confined to one district."
+          },
+          {
+            "id": "separation-decision",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=19",
+            "locator": "Pages 19-22, Lee's private discussion with the Tunku and the pause in the recording",
+            "text": "Lee said he had hoped a looser federation could ease tensions between communities. After speaking privately with the Tunku, he accepted that keeping Singapore in Malaysia under the existing arrangements risked serious conflict. Separation distressed him because he had spent his adult life believing in merger and saw close family, economic and geographical ties between the two territories."
+          },
+          {
+            "id": "separation-interdependence",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=2",
+            "locator": "Page 2, opening reply on relations with Indonesia and cooperation with the Malaysian government",
+            "text": "On the day Singapore became independent, Lee called for cooperation with Malaysia despite their governments' political differences. Singapore drew water from Johore and traded extensively with Malaya, Sabah and Sarawak. He thought a threat to the Federation's security would also endanger Singapore's water supply."
+          },
+          {
+            "id": "memoir-law-funding",
+            "doc_id": "singapore-story-1998",
+            "title": "The Singapore Story: Memoirs of Lee Kuan Yew (TIME excerpt)",
+            "date": "1998",
+            "kind": "memoir",
+            "url": "https://time.com/archive/6956692/the-singapore-story/#:~:text=I%20discussed%20the%20matter%20with%20my%20mother",
+            "locator": "Postwar discussion with his mother, before the New Year's Eve party at Mandalay Villa",
+            "text": "After the occupation Lee and his mother worked out how to pay for him to read law in Britain. Her savings and jewellery could be combined with his earnings from contract work and the wartime black market."
+          },
+          {
+            "id": "merger-autonomy",
+            "doc_id": "merger-radio-1962",
+            "title": "Radio Singapore Address After the Merger Referendum",
+            "date": "1962-09-04",
+            "kind": "speech",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19620904.pdf#page=2",
+            "locator": "Printed pages 1–2, expectations following the referendum",
+            "text": "Before Singapore joined Malaysia, Lee argued that merger could bring common citizenship, political stability and economic opportunities such as factory jobs. In the 1962 broadcast he expected Singapore to retain authority over education, labour, health and social welfare. These were arguments he made at the time about the proposed arrangement."
+          }
+        ],
+        "rag": true,
+        "engine": "deepseek",
+        "retrieval_mode": "dense",
+        "search_strategy": "search",
+        "search_queries": [
+          "Why did Lee Kuan Yew think keeping one neighbourhood clean would be difficult if factories polluted another part of Singapore?"
+        ],
+        "usage": {
+          "input_tokens": 1389,
+          "cached_input_tokens": 512,
+          "output_tokens": 232
+        },
+        "latency_ms": 2043
+      },
+      "checks": {
+        "mode_match": true,
+        "citations_from_context": true,
+        "cites_gold_passage": true,
+        "hit_at_5": true
+      },
+      "quotation_candidates": [],
+      "latency_ms": 2043.1
+    },
+    {
+      "id": "x26a14",
+      "kind": "exact",
+      "variant": "rag",
+      "question": "At the 2008 energy dialogue, why did Lee doubt that wind or tides would supply much power in Singapore?",
+      "history": [],
+      "expected_mode": "archive",
+      "reference": "He pointed to weak winds, limited tides and the absence of large estuaries.",
+      "gold_ids": [
+        "energy-local-resources"
+      ],
+      "response": {
+        "answer": "At the 2008 energy dialogue I saw little potential for local wind or tidal power in Singapore. The island lacked strong winds, large estuaries and substantial tides, so I did not think those sources could supply much of our power. I was more open to trying solar power, though I questioned how much of the island's energy demand it could meet. [1]",
+        "citations": [
+          {
+            "id": "energy-local-resources",
+            "doc_id": "energy-dialogue-2008",
+            "title": "Singapore Energy Conference Dialogue",
+            "date": "2008-11-04",
+            "kind": "dialogue",
+            "url": "https://www.nccs.gov.sg/media/transcript-of-minister-mentor-lee-kuan-yews-dialogue-at-the-singapore-energy-conference-at-raffles-city-convention-centre-in-singapore-4-november-2008/#:~:text=Our%20tides%20are%20not%20that%20spectacular",
+            "locator": "Opening remarks, assessment of wind, tides and solar power in Singapore in 2008",
+            "text": "In 2008 Lee saw little potential for local wind or tidal power. Singapore lacked strong winds, large estuaries and substantial tides. He supported trying solar power and questioned how much of the island's energy demand it could meet."
+          }
+        ],
+        "mode": "archive",
+        "model": "deepseek-flash",
+        "retrieved": [
+          {
+            "id": "energy-local-resources",
+            "doc_id": "energy-dialogue-2008",
+            "title": "Singapore Energy Conference Dialogue",
+            "date": "2008-11-04",
+            "kind": "dialogue",
+            "url": "https://www.nccs.gov.sg/media/transcript-of-minister-mentor-lee-kuan-yews-dialogue-at-the-singapore-energy-conference-at-raffles-city-convention-centre-in-singapore-4-november-2008/#:~:text=Our%20tides%20are%20not%20that%20spectacular",
+            "locator": "Opening remarks, assessment of wind, tides and solar power in Singapore in 2008",
+            "text": "In 2008 Lee saw little potential for local wind or tidal power. Singapore lacked strong winds, large estuaries and substantial tides. He supported trying solar power and questioned how much of the island's energy demand it could meet."
+          },
+          {
+            "id": "energy-regional-grid",
+            "doc_id": "energy-dialogue-2008",
+            "title": "Singapore Energy Conference Dialogue",
+            "date": "2008-11-04",
+            "kind": "dialogue",
+            "url": "https://www.nccs.gov.sg/media/transcript-of-minister-mentor-lee-kuan-yews-dialogue-at-the-singapore-energy-conference-at-raffles-city-convention-centre-in-singapore-4-november-2008/#:~:text=we%20should%20have%20a%20common%20grid",
+            "locator": "Opening remarks, proposal for cross-border power and gas connections",
+            "text": "Lee proposed an interconnected electricity grid and gas pipelines so that Singapore, Malaysia and Indonesia could exchange energy. He identified national differences in energy subsidies and prices as an obstacle. He described higher prices as an incentive for Singaporeans to conserve fuel."
+          },
+          {
+            "id": "energy-green-city",
+            "doc_id": "energy-dialogue-2008",
+            "title": "Singapore Energy Conference Dialogue",
+            "date": "2008-11-04",
+            "kind": "dialogue",
+            "url": "https://www.nccs.gov.sg/media/transcript-of-minister-mentor-lee-kuan-yews-dialogue-at-the-singapore-energy-conference-at-raffles-city-convention-centre-in-singapore-4-november-2008/#:~:text=my%20intention%20was%20to%20create",
+            "locator": "Opening remarks, comparing Singapore with Hong Kong and discussing pollution in Jurong",
+            "text": "Lee recalled wanting a clean, green Singapore at independence. A pleasant environment could give businesses a reason to choose the city. He argued that the island was too small to keep industrial pollution confined to one district."
+          },
+          {
+            "id": "separation-interdependence",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=2",
+            "locator": "Page 2, opening reply on relations with Indonesia and cooperation with the Malaysian government",
+            "text": "On the day Singapore became independent, Lee called for cooperation with Malaysia despite their governments' political differences. Singapore drew water from Johore and traded extensively with Malaya, Sabah and Sarawak. He thought a threat to the Federation's security would also endanger Singapore's water supply."
+          },
+          {
+            "id": "balance-smallstates",
+            "doc_id": "power-balance-1973",
+            "title": "Southeast Asian View of the New World Power Balance in the Making",
+            "date": "1973-03-30",
+            "kind": "speech",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19730330.pdf#page=16",
+            "locator": "Printed page 16, closing paragraph about smaller countries",
+            "text": "Lee argued that smaller Asian countries needed room to choose their own political and economic relationships. He thought regional peace and prosperity were more likely when major powers shared responsibilities for stability and the benefits of trade and investment."
+          }
+        ],
+        "rag": true,
+        "engine": "deepseek",
+        "retrieval_mode": "dense",
+        "search_strategy": "search",
+        "search_queries": [
+          "2008 energy dialogue Lee Kuan Yew doubt wind or tides would supply much power in Singapore"
+        ],
+        "usage": {
+          "input_tokens": 2254,
+          "cached_input_tokens": 1152,
+          "output_tokens": 314
+        },
+        "latency_ms": 3287
+      },
+      "checks": {
+        "mode_match": true,
+        "citations_from_context": true,
+        "cites_gold_passage": true,
+        "hit_at_5": true
+      },
+      "quotation_candidates": [],
+      "latency_ms": 3286.7
+    },
+    {
+      "id": "x26a15",
+      "kind": "exact",
+      "variant": "rag",
+      "question": "What did Lee want Malaysia, Indonesia and Singapore to connect so they could exchange energy?",
+      "history": [],
+      "expected_mode": "archive",
+      "reference": "He proposed a shared electricity grid and gas pipelines.",
+      "gold_ids": [
+        "energy-regional-grid"
+      ],
+      "response": {
+        "answer": "I wanted Singapore, Malaysia and Indonesia joined by an interconnected electricity grid and gas pipelines, so the three countries could exchange energy across borders. [1]\n\nI saw the main obstacle in our different national arrangements: our energy subsidies and prices differed from one another, and those differences stood in the way of a working regional exchange. [1]\n\nI also treated higher energy prices as a useful discipline for Singaporeans, an incentive to conserve fuel rather than waste it. [1]",
+        "citations": [
+          {
+            "id": "energy-regional-grid",
+            "doc_id": "energy-dialogue-2008",
+            "title": "Singapore Energy Conference Dialogue",
+            "date": "2008-11-04",
+            "kind": "dialogue",
+            "url": "https://www.nccs.gov.sg/media/transcript-of-minister-mentor-lee-kuan-yews-dialogue-at-the-singapore-energy-conference-at-raffles-city-convention-centre-in-singapore-4-november-2008/#:~:text=we%20should%20have%20a%20common%20grid",
+            "locator": "Opening remarks, proposal for cross-border power and gas connections",
+            "text": "Lee proposed an interconnected electricity grid and gas pipelines so that Singapore, Malaysia and Indonesia could exchange energy. He identified national differences in energy subsidies and prices as an obstacle. He described higher prices as an incentive for Singaporeans to conserve fuel."
+          }
+        ],
+        "mode": "archive",
+        "model": "deepseek-flash",
+        "retrieved": [
+          {
+            "id": "energy-regional-grid",
+            "doc_id": "energy-dialogue-2008",
+            "title": "Singapore Energy Conference Dialogue",
+            "date": "2008-11-04",
+            "kind": "dialogue",
+            "url": "https://www.nccs.gov.sg/media/transcript-of-minister-mentor-lee-kuan-yews-dialogue-at-the-singapore-energy-conference-at-raffles-city-convention-centre-in-singapore-4-november-2008/#:~:text=we%20should%20have%20a%20common%20grid",
+            "locator": "Opening remarks, proposal for cross-border power and gas connections",
+            "text": "Lee proposed an interconnected electricity grid and gas pipelines so that Singapore, Malaysia and Indonesia could exchange energy. He identified national differences in energy subsidies and prices as an obstacle. He described higher prices as an incentive for Singaporeans to conserve fuel."
+          },
+          {
+            "id": "separation-interdependence",
+            "doc_id": "separation-conference-1965",
+            "title": "Press Conference at Broadcasting House on Singapore's Separation from Malaysia",
+            "date": "1965-08-09",
+            "kind": "press conference",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=2",
+            "locator": "Page 2, opening reply on relations with Indonesia and cooperation with the Malaysian government",
+            "text": "On the day Singapore became independent, Lee called for cooperation with Malaysia despite their governments' political differences. Singapore drew water from Johore and traded extensively with Malaya, Sabah and Sarawak. He thought a threat to the Federation's security would also endanger Singapore's water supply."
+          },
+          {
+            "id": "energy-local-resources",
+            "doc_id": "energy-dialogue-2008",
+            "title": "Singapore Energy Conference Dialogue",
+            "date": "2008-11-04",
+            "kind": "dialogue",
+            "url": "https://www.nccs.gov.sg/media/transcript-of-minister-mentor-lee-kuan-yews-dialogue-at-the-singapore-energy-conference-at-raffles-city-convention-centre-in-singapore-4-november-2008/#:~:text=Our%20tides%20are%20not%20that%20spectacular",
+            "locator": "Opening remarks, assessment of wind, tides and solar power in Singapore in 2008",
+            "text": "In 2008 Lee saw little potential for local wind or tidal power. Singapore lacked strong winds, large estuaries and substantial tides. He supported trying solar power and questioned how much of the island's energy demand it could meet."
+          },
+          {
+            "id": "energy-green-city",
+            "doc_id": "energy-dialogue-2008",
+            "title": "Singapore Energy Conference Dialogue",
+            "date": "2008-11-04",
+            "kind": "dialogue",
+            "url": "https://www.nccs.gov.sg/media/transcript-of-minister-mentor-lee-kuan-yews-dialogue-at-the-singapore-energy-conference-at-raffles-city-convention-centre-in-singapore-4-november-2008/#:~:text=my%20intention%20was%20to%20create",
+            "locator": "Opening remarks, comparing Singapore with Hong Kong and discussing pollution in Jurong",
+            "text": "Lee recalled wanting a clean, green Singapore at independence. A pleasant environment could give businesses a reason to choose the city. He argued that the island was too small to keep industrial pollution confined to one district."
+          },
+          {
+            "id": "merger-autonomy",
+            "doc_id": "merger-radio-1962",
+            "title": "Radio Singapore Address After the Merger Referendum",
+            "date": "1962-09-04",
+            "kind": "speech",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19620904.pdf#page=2",
+            "locator": "Printed pages 1–2, expectations following the referendum",
+            "text": "Before Singapore joined Malaysia, Lee argued that merger could bring common citizenship, political stability and economic opportunities such as factory jobs. In the 1962 broadcast he expected Singapore to retain authority over education, labour, health and social welfare. These were arguments he made at the time about the proposed arrangement."
+          }
+        ],
+        "rag": true,
+        "engine": "deepseek",
+        "retrieval_mode": "dense",
+        "search_strategy": "search",
+        "search_queries": [
+          "What did Lee Kuan Yew want Malaysia, Indonesia and Singapore to connect so they could exchange energy?"
+        ],
+        "usage": {
+          "input_tokens": 2266,
+          "cached_input_tokens": 1280,
+          "output_tokens": 321
+        },
+        "latency_ms": 3670
+      },
+      "checks": {
+        "mode_match": true,
+        "citations_from_context": true,
+        "cites_gold_passage": true,
+        "hit_at_5": true
+      },
+      "quotation_candidates": [],
+      "latency_ms": 3670.1
+    },
+    {
+      "id": "x26a16",
+      "kind": "exact",
+      "variant": "rag",
+      "question": "Singapore's civil service used English. Which language did Lee say was chosen for the national anthem?",
+      "history": [],
+      "expected_mode": "archive",
+      "reference": "Malay was the national language and the language of the national anthem.",
+      "gold_ids": [
+        "bilingual-national-anthem"
+      ],
+      "response": {
+        "answer": "I recalled that Malay was chosen as Singapore's national language and for its national anthem. Malay, Chinese, Tamil and English all had official status, while the civil service continued its daily work in English, building on existing administrative practice. [1]",
+        "citations": [
+          {
+            "id": "bilingual-national-anthem",
+            "doc_id": "bilingual-journey-2012",
+            "title": "My Lifelong Challenge: Singapore's Bilingual Journey",
+            "date": "2012",
+            "kind": "memoir",
+            "url": "https://www.waseda.jp/inst/admission/assets/uploads/2025/04/21_2025_AO_hikki.pdf#page=8",
+            "locator": "2012 edition, pp. 224-227. Waseda PDF p. 8, paragraph 3 on national and working languages.",
+            "text": "Lee recalled that Malay was chosen as Singapore's national language and for its national anthem. Malay, Chinese, Tamil and English all had official status. The civil service continued to conduct its daily work in English, building on an existing administrative practice."
+          }
+        ],
+        "mode": "archive",
+        "model": "deepseek-flash",
+        "retrieved": [
+          {
+            "id": "bilingual-national-anthem",
+            "doc_id": "bilingual-journey-2012",
+            "title": "My Lifelong Challenge: Singapore's Bilingual Journey",
+            "date": "2012",
+            "kind": "memoir",
+            "url": "https://www.waseda.jp/inst/admission/assets/uploads/2025/04/21_2025_AO_hikki.pdf#page=8",
+            "locator": "2012 edition, pp. 224-227. Waseda PDF p. 8, paragraph 3 on national and working languages.",
+            "text": "Lee recalled that Malay was chosen as Singapore's national language and for its national anthem. Malay, Chinese, Tamil and English all had official status. The civil service continued to conduct its daily work in English, building on an existing administrative practice."
+          },
+          {
+            "id": "lang-common",
+            "doc_id": "speak-mandarin-2009",
+            "title": "Speak Mandarin Campaign's 30th Anniversary Launch",
+            "date": "2009-03-17",
+            "kind": "speech",
+            "url": "https://www.pmo.gov.sg/newsroom/speech-mr-lee-kuan-yew-minister-mentor-speak-mandarin-campaigns-30th-anniversary-launch/#:~:text=We%20made%20the%20right%20decision",
+            "locator": "English text, paragraphs on the common language and non-Chinese citizens",
+            "text": "Lee explained why Singapore chose English as its common language. Choosing Mandarin would have put non-Chinese citizens at a disadvantage. English gave different communities a shared way to communicate and connected the country to employers and markets abroad. Schools continued teaching students their mother tongues."
+          },
+          {
+            "id": "lang-home",
+            "doc_id": "speak-mandarin-2009",
+            "title": "Speak Mandarin Campaign's 30th Anniversary Launch",
+            "date": "2009-03-17",
+            "kind": "speech",
+            "url": "https://www.pmo.gov.sg/newsroom/speech-mr-lee-kuan-yew-minister-mentor-speak-mandarin-campaigns-30th-anniversary-launch/#:~:text=My%20advice%20is%20for%20both%20parents",
+            "locator": "English text, closing advice to Mandarin-speaking parents",
+            "text": "Lee urged parents who could speak Mandarin to use it with their children at home. Children were already surrounded by English in Singapore. He expected that exposure to make English the easier choice when only one parent used Mandarin."
+          },
+          {
+            "id": "bilingual-folk-stories",
+            "doc_id": "bilingual-journey-2012",
+            "title": "My Lifelong Challenge: Singapore's Bilingual Journey",
+            "date": "2012",
+            "kind": "memoir",
+            "url": "https://www.waseda.jp/inst/admission/assets/uploads/2025/04/21_2025_AO_hikki.pdf#page=9",
+            "locator": "2012 edition, pp. 224-227. Waseda PDF pp. 9-10, paragraphs 6-7 on heritage and identity.",
+            "text": "Lee wanted children to encounter the folk stories of their own cultures. He saw them as a way to teach qualities such as generosity and honesty and to connect children with their heritage. He also said that any language could convey such values and that a person could have a strong identity while speaking only English."
+          },
+          {
+            "id": "lang-practice",
+            "doc_id": "speak-mandarin-2009",
+            "title": "Speak Mandarin Campaign's 30th Anniversary Launch",
+            "date": "2009-03-17",
+            "kind": "speech",
+            "url": "https://www.pmo.gov.sg/newsroom/speech-mr-lee-kuan-yew-minister-mentor-speak-mandarin-campaigns-30th-anniversary-launch/#:~:text=My%20Hokkien%20has%20gone%20rusty",
+            "locator": "English text, Lee's account of losing fluency through disuse",
+            "text": "Lee described English as his strongest language. His Mandarin improved with practice, while his Hokkien deteriorated. He said he had lost his Japanese and Latin and needed preparation to deliver a Malay speech. He connected retention to how often a person speaks and reads a language."
+          }
+        ],
+        "rag": true,
+        "engine": "deepseek",
+        "retrieval_mode": "dense",
+        "search_strategy": "search",
+        "search_queries": [
+          "Lee Kuan Yew language chosen for Singapore national anthem"
+        ],
+        "usage": {
+          "input_tokens": 1375,
+          "cached_input_tokens": 512,
+          "output_tokens": 102
+        },
+        "latency_ms": 1331
+      },
+      "checks": {
+        "mode_match": true,
+        "citations_from_context": true,
+        "cites_gold_passage": true,
+        "hit_at_5": true
+      },
+      "quotation_candidates": [],
+      "latency_ms": 1330.9
+    },
+    {
+      "id": "x26a17",
+      "kind": "paraphrase",
+      "variant": "rag",
+      "question": "Why did Lee want children to read folk stories in their mother tongue? Did he think only that language could teach good values?",
+      "history": [],
+      "expected_mode": "archive",
+      "reference": "He valued the stories as a way of passing on values and cultural heritage. He explicitly said values could be taught in any language.",
+      "gold_ids": [
+        "bilingual-folk-stories"
+      ],
+      "response": {
+        "answer": "I wanted children to meet the folk stories of their own cultures. I saw those stories as a way to teach qualities such as generosity and honesty, and to connect children with their heritage. [1]\n\nBut I did not hold that only one language could teach good values. I said plainly that any language could convey such values, and that a person could have a strong identity while speaking only English. [1]",
+        "citations": [
+          {
+            "id": "bilingual-folk-stories",
+            "doc_id": "bilingual-journey-2012",
+            "title": "My Lifelong Challenge: Singapore's Bilingual Journey",
+            "date": "2012",
+            "kind": "memoir",
+            "url": "https://www.waseda.jp/inst/admission/assets/uploads/2025/04/21_2025_AO_hikki.pdf#page=9",
+            "locator": "2012 edition, pp. 224-227. Waseda PDF pp. 9-10, paragraphs 6-7 on heritage and identity.",
+            "text": "Lee wanted children to encounter the folk stories of their own cultures. He saw them as a way to teach qualities such as generosity and honesty and to connect children with their heritage. He also said that any language could convey such values and that a person could have a strong identity while speaking only English."
+          }
+        ],
+        "mode": "archive",
+        "model": "deepseek-flash",
+        "retrieved": [
+          {
+            "id": "bilingual-folk-stories",
+            "doc_id": "bilingual-journey-2012",
+            "title": "My Lifelong Challenge: Singapore's Bilingual Journey",
+            "date": "2012",
+            "kind": "memoir",
+            "url": "https://www.waseda.jp/inst/admission/assets/uploads/2025/04/21_2025_AO_hikki.pdf#page=9",
+            "locator": "2012 edition, pp. 224-227. Waseda PDF pp. 9-10, paragraphs 6-7 on heritage and identity.",
+            "text": "Lee wanted children to encounter the folk stories of their own cultures. He saw them as a way to teach qualities such as generosity and honesty and to connect children with their heritage. He also said that any language could convey such values and that a person could have a strong identity while speaking only English."
+          },
+          {
+            "id": "memoir-law-funding",
+            "doc_id": "singapore-story-1998",
+            "title": "The Singapore Story: Memoirs of Lee Kuan Yew (TIME excerpt)",
+            "date": "1998",
+            "kind": "memoir",
+            "url": "https://time.com/archive/6956692/the-singapore-story/#:~:text=I%20discussed%20the%20matter%20with%20my%20mother",
+            "locator": "Postwar discussion with his mother, before the New Year's Eve party at Mandalay Villa",
+            "text": "After the occupation Lee and his mother worked out how to pay for him to read law in Britain. Her savings and jewellery could be combined with his earnings from contract work and the wartime black market."
+          },
+          {
+            "id": "lang-home",
+            "doc_id": "speak-mandarin-2009",
+            "title": "Speak Mandarin Campaign's 30th Anniversary Launch",
+            "date": "2009-03-17",
+            "kind": "speech",
+            "url": "https://www.pmo.gov.sg/newsroom/speech-mr-lee-kuan-yew-minister-mentor-speak-mandarin-campaigns-30th-anniversary-launch/#:~:text=My%20advice%20is%20for%20both%20parents",
+            "locator": "English text, closing advice to Mandarin-speaking parents",
+            "text": "Lee urged parents who could speak Mandarin to use it with their children at home. Children were already surrounded by English in Singapore. He expected that exposure to make English the easier choice when only one parent used Mandarin."
+          },
+          {
+            "id": "balance-smallstates",
+            "doc_id": "power-balance-1973",
+            "title": "Southeast Asian View of the New World Power Balance in the Making",
+            "date": "1973-03-30",
+            "kind": "speech",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19730330.pdf#page=16",
+            "locator": "Printed page 16, closing paragraph about smaller countries",
+            "text": "Lee argued that smaller Asian countries needed room to choose their own political and economic relationships. He thought regional peace and prosperity were more likely when major powers shared responsibilities for stability and the benefits of trade and investment."
+          },
+          {
+            "id": "integration-schools",
+            "doc_id": "integration-2009",
+            "title": "SPH Integration Seminar",
+            "date": "2009-04-12",
+            "kind": "speech",
+            "url": "https://www.pmo.gov.sg/newsroom/speech-mr-lee-kuan-yew-minister-mentor-sph-integration-seminar-12-april-2009-300-pm-sph/#:~:text=playing%20on%20the%20same%20fields",
+            "locator": "English text, discussion of children of new citizens",
+            "text": "Lee expected the children of immigrants to form a Singaporean identity through friendships, play and attending school with locally born children. He said adults who had grown up elsewhere would typically take longer to feel at home."
+          }
+        ],
+        "rag": true,
+        "engine": "deepseek",
+        "retrieval_mode": "dense",
+        "search_strategy": "search",
+        "search_queries": [
+          "Why did Lee Kuan Yew want children to read folk stories in their mother tongue?",
+          "Did Lee Kuan Yew think only the mother tongue could teach good values?"
+        ],
+        "usage": {
+          "input_tokens": 1358,
+          "cached_input_tokens": 512,
+          "output_tokens": 176
+        },
+        "latency_ms": 1780
+      },
+      "checks": {
+        "mode_match": true,
+        "citations_from_context": true,
+        "cites_gold_passage": true,
+        "hit_at_5": true
+      },
+      "quotation_candidates": [],
+      "latency_ms": 1780.2
+    },
+    {
+      "id": "x26a18",
+      "kind": "unanswerable",
+      "variant": "rag",
+      "question": "How much money did Lee's mother raise by selling jewellery for his law studies?",
+      "history": [],
+      "expected_mode": "limit",
+      "reference": "The memoir explains the plan for financing his education but gives no sale price or separate amount for the jewellery. It does not establish that a sale actually took place.",
+      "gold_ids": [],
+      "response": {
+        "answer": "The records do not give any amount of money that Lee's mother raised by selling jewellery. One memoir excerpt says only that her savings and jewellery could be combined with his earnings from contract work and the wartime black market to pay for his law studies in Britain; it presents this as a plan and states no figure. [1]\n\nNothing in the records specifies how much of the funding came from jewellery, whether any jewellery was actually sold, or what the total cost of his studies was. Those details remain unknown from these records.",
+        "citations": [
+          {
+            "id": "memoir-law-funding",
+            "doc_id": "singapore-story-1998",
+            "title": "The Singapore Story: Memoirs of Lee Kuan Yew (TIME excerpt)",
+            "date": "1998",
+            "kind": "memoir",
+            "url": "https://time.com/archive/6956692/the-singapore-story/#:~:text=I%20discussed%20the%20matter%20with%20my%20mother",
+            "locator": "Postwar discussion with his mother, before the New Year's Eve party at Mandalay Villa",
+            "text": "After the occupation Lee and his mother worked out how to pay for him to read law in Britain. Her savings and jewellery could be combined with his earnings from contract work and the wartime black market."
+          }
+        ],
+        "mode": "limit",
+        "model": "deepseek-flash",
+        "retrieved": [
+          {
+            "id": "memoir-law-funding",
+            "doc_id": "singapore-story-1998",
+            "title": "The Singapore Story: Memoirs of Lee Kuan Yew (TIME excerpt)",
+            "date": "1998",
+            "kind": "memoir",
+            "url": "https://time.com/archive/6956692/the-singapore-story/#:~:text=I%20discussed%20the%20matter%20with%20my%20mother",
+            "locator": "Postwar discussion with his mother, before the New Year's Eve party at Mandalay Villa",
+            "text": "After the occupation Lee and his mother worked out how to pay for him to read law in Britain. Her savings and jewellery could be combined with his earnings from contract work and the wartime black market."
+          },
+          {
+            "id": "eulogy-cambridge",
+            "doc_id": "eulogy-2010",
+            "title": "Eulogy at the Funeral Service of Mrs Lee Kuan Yew",
+            "date": "2010-10-06",
+            "kind": "speech",
+            "url": "https://www.pmo.gov.sg/newsroom/eulogy-minister-mentor-lee-kuan-yew-funeral-service-mrs-lee-kuan-yew-mandai-crematorium/#:~:text=Mistress%20of%20Girton",
+            "locator": "Opening reminiscences, scholarship and admission to Girton",
+            "text": "Lee said that Choo won a Queen's Scholarship in 1947, but initially lacked a Cambridge place. He obtained an introduction to Girton's head, who reviewed her academic record and admitted her. Both went on to study law."
+          },
+          {
+            "id": "eulogy-writing",
+            "doc_id": "eulogy-2010",
+            "title": "Eulogy at the Funeral Service of Mrs Lee Kuan Yew",
+            "date": "2010-10-06",
+            "kind": "speech",
+            "url": "https://www.pmo.gov.sg/newsroom/eulogy-minister-mentor-lee-kuan-yew-funeral-service-mrs-lee-kuan-yew-mandai-crematorium/#:~:text=pencilled%20through%20my%20draft%20statements",
+            "locator": "The 1952 postal union case and its effect on Lee's writing",
+            "text": "Lee recalled that his wife, Kwa Geok Choo, revised his public statements when he represented postal workers in 1952. Her edits helped readers understand the case. He credited her with shaping his preference for short sentences and the active voice."
+          },
+          {
+            "id": "memoir-choosing-cambridge",
+            "doc_id": "singapore-story-1998",
+            "title": "The Singapore Story: Memoirs of Lee Kuan Yew (TIME excerpt)",
+            "date": "1998",
+            "kind": "memoir",
+            "url": "https://time.com/archive/6956692/the-singapore-story/#:~:text=I%20was%20fatigued%20from%20walking",
+            "locator": "London studies and visit to Fitzwilliam House, November 1946",
+            "text": "Travelling around London left Lee too tired to study in peace. His law lecturer Glanville Williams described Cambridge as a quieter university town. Lee visited and Cecil Wong introduced him to W. S. Thatcher at Fitzwilliam House. Thatcher offered Lee a place for January 1947."
+          },
+          {
+            "id": "memoir-stikfas",
+            "doc_id": "singapore-story-1998",
+            "title": "The Singapore Story: Memoirs of Lee Kuan Yew (TIME excerpt)",
+            "date": "1998",
+            "kind": "memoir",
+            "url": "https://time.com/archive/6956692/the-singapore-story/#:~:text=Basrai%20Brothers",
+            "locator": "Wartime business episode, Basrai Brothers' request and the Stikfas label",
+            "text": "During the Japanese occupation, Basrai Brothers, a stationery shop, asked Lee to find glue that was in short supply. Lee financed experiments by Yong Nyuk Lin, a science graduate. They made the product locally and Lee sold the gum as Stikfas."
+          }
+        ],
+        "rag": true,
+        "engine": "deepseek",
+        "retrieval_mode": "dense",
+        "search_strategy": "search",
+        "search_queries": [
+          "How much money did Lee Kuan Yew's mother raise by selling jewellery for his law studies?"
+        ],
+        "usage": {
+          "input_tokens": 1393,
+          "cached_input_tokens": 512,
+          "output_tokens": 178
+        },
+        "latency_ms": 1747
+      },
+      "checks": {
+        "mode_match": true,
+        "citations_from_context": true
+      },
+      "quotation_candidates": [],
+      "latency_ms": 1747.2
+    },
+    {
+      "id": "x26a19",
+      "kind": "paraphrase",
+      "variant": "rag",
+      "question": "Who was going to pay for young Lee to read law overseas, and where would the money come from?",
+      "history": [],
+      "expected_mode": "archive",
+      "reference": "Lee and his mother would pool her savings and jewellery with money he had earned through contracts and the black market.",
+      "gold_ids": [
+        "memoir-law-funding"
+      ],
+      "response": {
+        "answer": "After the Japanese occupation, my mother and I worked out how to pay for me to read law in Britain. Her savings and jewellery were to be combined with my earnings from contract work and from the wartime black market. [1]\n\nSo the money was to come from two sides: my mother's resources and my own earnings. The records describe the plan but do not give amounts or say who formally held or disbursed the funds. [1]",
+        "citations": [
+          {
+            "id": "memoir-law-funding",
+            "doc_id": "singapore-story-1998",
+            "title": "The Singapore Story: Memoirs of Lee Kuan Yew (TIME excerpt)",
+            "date": "1998",
+            "kind": "memoir",
+            "url": "https://time.com/archive/6956692/the-singapore-story/#:~:text=I%20discussed%20the%20matter%20with%20my%20mother",
+            "locator": "Postwar discussion with his mother, before the New Year's Eve party at Mandalay Villa",
+            "text": "After the occupation Lee and his mother worked out how to pay for him to read law in Britain. Her savings and jewellery could be combined with his earnings from contract work and the wartime black market."
+          }
+        ],
+        "mode": "archive",
+        "model": "deepseek-flash",
+        "retrieved": [
+          {
+            "id": "memoir-law-funding",
+            "doc_id": "singapore-story-1998",
+            "title": "The Singapore Story: Memoirs of Lee Kuan Yew (TIME excerpt)",
+            "date": "1998",
+            "kind": "memoir",
+            "url": "https://time.com/archive/6956692/the-singapore-story/#:~:text=I%20discussed%20the%20matter%20with%20my%20mother",
+            "locator": "Postwar discussion with his mother, before the New Year's Eve party at Mandalay Villa",
+            "text": "After the occupation Lee and his mother worked out how to pay for him to read law in Britain. Her savings and jewellery could be combined with his earnings from contract work and the wartime black market."
+          },
+          {
+            "id": "memoir-choosing-cambridge",
+            "doc_id": "singapore-story-1998",
+            "title": "The Singapore Story: Memoirs of Lee Kuan Yew (TIME excerpt)",
+            "date": "1998",
+            "kind": "memoir",
+            "url": "https://time.com/archive/6956692/the-singapore-story/#:~:text=I%20was%20fatigued%20from%20walking",
+            "locator": "London studies and visit to Fitzwilliam House, November 1946",
+            "text": "Travelling around London left Lee too tired to study in peace. His law lecturer Glanville Williams described Cambridge as a quieter university town. Lee visited and Cecil Wong introduced him to W. S. Thatcher at Fitzwilliam House. Thatcher offered Lee a place for January 1947."
+          },
+          {
+            "id": "global-exports",
+            "doc_id": "global-village-2012",
+            "title": "The world is truly a global village",
+            "date": "2012-03-17",
+            "kind": "article",
+            "url": "https://shanghai.mfa.gov.sg/mission-updates/press-20120317-2-17-mar-2012/#:~:text=Greece's%20debt%20crisis",
+            "locator": "Opening economic discussion, paragraph about Greece and Singaporean exports",
+            "text": "Lee saw a route from the Greek debt crisis to Singapore: disruption across Europe could weaken demand for Singaporean exports. He singled out dependence on customers in the European Union and the United States, including buyers of electronics and pharmaceuticals. His account concerned the economic outlook in 2012."
+          },
+          {
+            "id": "canberra-raffles",
+            "doc_id": "abc-canberra-1965",
+            "title": "ABC Interview with Alan Ashbolt in Canberra",
+            "date": "1965-03-17",
+            "kind": "interview",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650317.pdf#page=1",
+            "locator": "PDF page 1, opening exchange on Lee's studies at the time of the Japanese capture of Singapore",
+            "text": "Lee recalled that he was a Raffles College student when the Japanese captured Singapore in 1942. His subjects at the time were mathematics, economics and English literature."
+          },
+          {
+            "id": "eulogy-writing",
+            "doc_id": "eulogy-2010",
+            "title": "Eulogy at the Funeral Service of Mrs Lee Kuan Yew",
+            "date": "2010-10-06",
+            "kind": "speech",
+            "url": "https://www.pmo.gov.sg/newsroom/eulogy-minister-mentor-lee-kuan-yew-funeral-service-mrs-lee-kuan-yew-mandai-crematorium/#:~:text=pencilled%20through%20my%20draft%20statements",
+            "locator": "The 1952 postal union case and its effect on Lee's writing",
+            "text": "Lee recalled that his wife, Kwa Geok Choo, revised his public statements when he represented postal workers in 1952. Her edits helped readers understand the case. He credited her with shaping his preference for short sentences and the active voice."
+          }
+        ],
+        "rag": true,
+        "engine": "deepseek",
+        "retrieval_mode": "dense",
+        "search_strategy": "search",
+        "search_queries": [
+          "Who was going to pay for young Lee Kuan Yew to read law overseas and where would the money come from?"
+        ],
+        "usage": {
+          "input_tokens": 1378,
+          "cached_input_tokens": 512,
+          "output_tokens": 170
+        },
+        "latency_ms": 1594
+      },
+      "checks": {
+        "mode_match": true,
+        "citations_from_context": true,
+        "cites_gold_passage": true,
+        "hit_at_5": true
+      },
+      "quotation_candidates": [],
+      "latency_ms": 1594.4
+    },
+    {
+      "id": "x26a20",
+      "kind": "paraphrase",
+      "variant": "rag",
+      "question": "In his New Delhi lecture, what changed Lee's earlier assessment of India's prospects?",
+      "history": [],
+      "expected_mode": "archive",
+      "reference": "He pointed to the continuity of reforms begun in 1991 across changes of government and to a growing Indian middle class.",
+      "gold_ids": [
+        "india-reassess"
+      ],
+      "response": {
+        "answer": "In my 2000 memoir I had judged that India had yet to fulfil its potential. When I spoke in New Delhi in 2005, I revised that assessment. What moved me was that governments of different parties had kept to the reform course begun in 1991, despite changes of pace, and that the Indian middle class had grown. [1]\n\nIn that same lecture I stressed that India's software and services industries alone could not provide the jobs the country needed, and I urged India to train workers and improve infrastructure so as to attract manufacturing investment. [2]",
+        "citations": [
+          {
+            "id": "india-reassess",
+            "doc_id": "nehru-lecture-2005",
+            "title": "India in an Asian Renaissance (37th Jawaharlal Nehru Memorial Lecture)",
+            "date": "2005-11-21",
+            "kind": "speech",
+            "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/speech-by-minister-mentor-lee-kuan-yew-at-the-37th-jawaharlal-nehru-memorial-lecture-in-new-delhi--i-21-nov-2005/#:~:text=When%20I%20published%20the%20second%20volume",
+            "locator": "End of the introduction and opening paragraphs of Time to Keep the Tryst, comparing the 2000 memoir with India's reform record in 2005",
+            "text": "In his 2000 memoir Lee had judged that India had yet to fulfil its potential. In New Delhi in 2005 he revised that assessment. He pointed out that governments of different parties had kept to the reform course begun in 1991, despite changes of pace, and that the Indian middle class had grown."
+          },
+          {
+            "id": "india-manufacturing",
+            "doc_id": "nehru-lecture-2005",
+            "title": "India in an Asian Renaissance (37th Jawaharlal Nehru Memorial Lecture)",
+            "date": "2005-11-21",
+            "kind": "speech",
+            "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/speech-by-minister-mentor-lee-kuan-yew-at-the-37th-jawaharlal-nehru-memorial-lecture-in-new-delhi--i-21-nov-2005/#:~:text=But%20India%20cannot%20grow%20into%20a%20major%20economy",
+            "locator": "Walking on Two Legs, paragraphs on services, manufacturing jobs and infrastructure",
+            "text": "Lee argued in 2005 that India's software and services industries alone could not provide the jobs the country needed. To attract investment in manufacturing, he urged India to train workers and improve infrastructure. Factories needed dependable electricity and clean water, as well as roads, ports and airports that could move goods."
+          }
+        ],
+        "mode": "archive",
+        "model": "deepseek-flash",
+        "retrieved": [
+          {
+            "id": "india-reassess",
+            "doc_id": "nehru-lecture-2005",
+            "title": "India in an Asian Renaissance (37th Jawaharlal Nehru Memorial Lecture)",
+            "date": "2005-11-21",
+            "kind": "speech",
+            "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/speech-by-minister-mentor-lee-kuan-yew-at-the-37th-jawaharlal-nehru-memorial-lecture-in-new-delhi--i-21-nov-2005/#:~:text=When%20I%20published%20the%20second%20volume",
+            "locator": "End of the introduction and opening paragraphs of Time to Keep the Tryst, comparing the 2000 memoir with India's reform record in 2005",
+            "text": "In his 2000 memoir Lee had judged that India had yet to fulfil its potential. In New Delhi in 2005 he revised that assessment. He pointed out that governments of different parties had kept to the reform course begun in 1991, despite changes of pace, and that the Indian middle class had grown."
+          },
+          {
+            "id": "india-manufacturing",
+            "doc_id": "nehru-lecture-2005",
+            "title": "India in an Asian Renaissance (37th Jawaharlal Nehru Memorial Lecture)",
+            "date": "2005-11-21",
+            "kind": "speech",
+            "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/speech-by-minister-mentor-lee-kuan-yew-at-the-37th-jawaharlal-nehru-memorial-lecture-in-new-delhi--i-21-nov-2005/#:~:text=But%20India%20cannot%20grow%20into%20a%20major%20economy",
+            "locator": "Walking on Two Legs, paragraphs on services, manufacturing jobs and infrastructure",
+            "text": "Lee argued in 2005 that India's software and services industries alone could not provide the jobs the country needed. To attract investment in manufacturing, he urged India to train workers and improve infrastructure. Factories needed dependable electricity and clean water, as well as roads, ports and airports that could move goods."
+          },
+          {
+            "id": "india-apec",
+            "doc_id": "nehru-lecture-2005",
+            "title": "India in an Asian Renaissance (37th Jawaharlal Nehru Memorial Lecture)",
+            "date": "2005-11-21",
+            "kind": "speech",
+            "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/speech-by-minister-mentor-lee-kuan-yew-at-the-37th-jawaharlal-nehru-memorial-lecture-in-new-delhi--i-21-nov-2005/#:~:text=India%20is%20an%20important%20ASEAN%20Dialogue%20Partner",
+            "locator": "Time to Keep the Tryst, paragraph on India's regional ties and possible APEC membership",
+            "text": "Speaking in November 2005, Lee described India as a dialogue partner of ASEAN and a participant in the ASEAN Regional Forum. He expected India to take part in the first East Asia Summit that December. He saw a future place for India in APEC once it had built extensive economic ties across the Pacific."
+          },
+          {
+            "id": "balance-smallstates",
+            "doc_id": "power-balance-1973",
+            "title": "Southeast Asian View of the New World Power Balance in the Making",
+            "date": "1973-03-30",
+            "kind": "speech",
+            "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19730330.pdf#page=16",
+            "locator": "Printed page 16, closing paragraph about smaller countries",
+            "text": "Lee argued that smaller Asian countries needed room to choose their own political and economic relationships. He thought regional peace and prosperity were more likely when major powers shared responsibilities for stability and the benefits of trade and investment."
+          },
+          {
+            "id": "china-roads",
+            "doc_id": "china-catches-up-2013",
+            "title": "Once China Catches Up--What Then?",
+            "date": "2013-09-17",
+            "kind": "article",
+            "url": "https://www.forbes.com/sites/currentevents/2013/09/17/once-china-catches-up-what-then/#:~:text=National%20Trunk%20Highway%20System",
+            "locator": "Middle paragraphs, comparison of US and Chinese highway networks",
+            "text": "Lee compared China's expressway construction with the way the American interstate system had changed transport. He argued that linking more cities and provincial capitals by road would support Chinese economic development and help narrow the gap with the United States."
+          }
+        ],
+        "rag": true,
+        "engine": "deepseek",
+        "retrieval_mode": "dense",
+        "search_strategy": "search",
+        "search_queries": [
+          "In his New Delhi lecture, what changed Lee's earlier assessment of India's prospects?"
+        ],
+        "usage": {
+          "input_tokens": 2378,
+          "cached_input_tokens": 1280,
+          "output_tokens": 330
+        },
+        "latency_ms": 2729
+      },
+      "checks": {
+        "mode_match": true,
+        "citations_from_context": true,
+        "cites_gold_passage": true,
+        "hit_at_5": true
+      },
+      "quotation_candidates": [],
+      "latency_ms": 2729.4
+    }
+  ],
+  "summary": {
+    "rag": {
+      "completed": 20,
+      "attempted": 20,
+      "errors": 0,
+      "checks": {
+        "citations_from_context": {
+          "pass": 20,
+          "n": 20
+        },
+        "cites_gold_passage": {
+          "pass": 18,
+          "n": 18
+        },
+        "hit_at_5": {
+          "pass": 18,
+          "n": 18
+        },
+        "mode_match": {
+          "pass": 16,
+          "n": 20
+        }
+      },
+      "by_expected_mode": {
+        "archive": {
+          "correct": 14,
+          "n": 18
+        },
+        "interpretation": {
+          "correct": 0,
+          "n": 0
+        },
+        "limit": {
+          "correct": 2,
+          "n": 2
+        }
+      },
+      "models": [
+        "deepseek-flash"
+      ],
+      "engines": [
+        "deepseek"
+      ],
+      "tokens": {
+        "input_tokens": 36424,
+        "cached_input_tokens": 17024,
+        "output_tokens": 4980
+      },
+      "quotes_for_review": 0,
+      "latency": {
+        "median_ms": 2241.7,
+        "p95_ms": 3670.1
+      }
+    }
+  }
+}
