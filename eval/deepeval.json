@@ -1,0 +1,2101 @@
+{
+  "configuration": {
+    "cases_sha256": "9007ce187cd757bbfe6b1f569aef57226b4b25efafc398ed08bfaa396fe8025a",
+    "archive_sha256": "c4b728fe40fc7b9af43c109c4694b3996babe653655273416d39c57f8c5c652d",
+    "answers_sha256": "30c32f5ed508fe1b6d64984b192de6e53700e0583aa7b21ede34ffeef241755e",
+    "runner_sha256": "0c42dbbcd57397f5820a2fc1d479f5b558f5773c3eff00bcec6b5ea6850a3ab9",
+    "deepeval_version": "4.3.7",
+    "openai_version": "3.62.2",
+    "judge_provider": "deepseek",
+    "judge_model": "deepseek-flash",
+    "reasoning_effort": "none",
+    "threshold": 0.7
+  },
+  "summary": {
+    "faithfulness": {
+      "eligible": 20,
+      "graded": 20,
+      "not_applicable": 0,
+      "pending": 0,
+      "errors": 0,
+      "mean": 0.9828571428571429,
+      "passed": 20
+    },
+    "answer_relevancy": {
+      "eligible": 20,
+      "graded": 20,
+      "not_applicable": 0,
+      "pending": 0,
+      "errors": 0,
+      "mean": 0.7545833333333333,
+      "passed": 13
+    },
+    "contextual_precision": {
+      "eligible": 18,
+      "graded": 18,
+      "not_applicable": 2,
+      "pending": 0,
+      "errors": 0,
+      "mean": 0.9722222222222222,
+      "passed": 17
+    },
+    "contextual_recall": {
+      "eligible": 18,
+      "graded": 18,
+      "not_applicable": 2,
+      "pending": 0,
+      "errors": 0,
+      "mean": 1.0,
+      "passed": 18
+    }
+  },
+  "rows": {
+    "x26a01": {
+      "answer_relevancy": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the output is perfectly relevant, with no irrelevant statements, directly addressing the subjects Lee was studying at Raffles College when Singapore fell in 1942.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          }
+        ]
+      },
+      "contextual_precision": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because all relevant nodes are ranked above irrelevant ones. The first node directly answers the question with 'His subjects at the time were mathematics, economics and English literature,' and the subsequent nodes are all irrelevant, discussing topics like travel, funding, scholarships, and geography that do not address Lee's subjects at Raffles College in 1942.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "The text explicitly states: 'His subjects at the time were mathematics, economics and English literature,' directly answering the question."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text discusses Lee's later travel to London and Cambridge admission in 1947, not his subjects at Raffles College in 1942."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text covers funding for law studies after the occupation, unrelated to subjects studied at Raffles College in 1942."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text mentions Choo's Queen's Scholarship and Cambridge admission, not Lee's subjects at Raffles College."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text discusses Singapore's geographic advantage and natural resources, with no mention of Lee's studies at Raffles College."
+          }
+        ]
+      },
+      "faithfulness": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because there are no contradictions at all—the actual output is fully faithful to the retrieval context. Excellent work!",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          }
+        ]
+      },
+      "contextual_recall": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the expected output is fully supported by the 1st node in retrieval context, which explicitly lists the same subjects, indicating perfect recall.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "The 1st node in the retrieval context states: 'His subjects at the time were mathematics, economics and English literature.'",
+            "expected_output": "He was studying mathematics, economics and English literature."
+          }
+        ]
+      }
+    },
+    "x26a02": {
+      "contextual_precision": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the only relevant node is ranked first in the retrieval contexts, directly explaining that the rapid replacement of British officials by Japanese officers broke Lee's generation's belief in British rule, while all subsequent nodes are irrelevant and correctly placed below it.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "This directly answers the question, stating that 'the rapid replacement of British officials by Japanese officers broke his generation's belief that the British had a natural talent for ruling them.'"
+          },
+          {
+            "verdict": "no",
+            "reason": "This discusses Singapore's separation from Malaysia and water supply issues, not Lee's belief about British governing qualifications."
+          },
+          {
+            "verdict": "no",
+            "reason": "This mentions Lee being a Raffles College student when the Japanese captured Singapore in 1942 but does not address his belief about British qualification to govern."
+          },
+          {
+            "verdict": "no",
+            "reason": "This concerns federation and separation from Malaysia, not the undermining of Lee's belief in British rule."
+          },
+          {
+            "verdict": "no",
+            "reason": "This discusses multiracial independence and equal belonging of communities, unrelated to the British governing belief."
+          }
+        ]
+      },
+      "faithfulness": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because there are no contradictions—the actual output is fully faithful to the retrieval context. Great job staying perfectly aligned!",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          }
+        ]
+      },
+      "answer_relevancy": {
+        "status": "graded",
+        "score": 0.5714285714285714,
+        "reason": "The score is 0.57 because parts of the output include personal background and academic details that do not directly answer the question about what shook Lee's belief, but the response still contains some relevant content addressing the topic.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "no",
+            "reason": "This statement provides personal background about the speaker but does not directly address what shook the belief about British governance."
+          },
+          {
+            "verdict": "no",
+            "reason": "This statement describes the speaker's academic subjects and is irrelevant to the belief about British qualification to govern."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "This statement presents a conclusion drawn from the experience but does not directly explain what shook the belief; it is supporting context."
+          },
+          {
+            "verdict": "no",
+            "reason": "This statement gives a timeline about the conviction but does not address the cause of the shaken belief."
+          }
+        ]
+      },
+      "contextual_recall": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because both sentences in the expected output are directly supported by the 1st node in retrieval context, which mentions the rapid replacement of British officials by Japanese officers and how it broke the belief in British natural talent for ruling.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "1st node states 'the rapid replacement of British officials by Japanese officers' during the occupation, matching the first sentence.",
+            "expected_output": "During the occupation, Japanese officers rapidly took over the offices previously held by the British. This undermined the idea that Britain had an inherent ability to rule."
+          },
+          {
+            "verdict": "yes",
+            "reason": "1st node states the replacement 'broke his generation's belief that the British had a natural talent for ruling them', matching the second sentence.",
+            "expected_output": "During the occupation, Japanese officers rapidly took over the offices previously held by the British. This undermined the idea that Britain had an inherent ability to rule."
+          }
+        ]
+      }
+    },
+    "x26a03": {
+      "answer_relevancy": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the actual output contains no irrelevant statements, fully and directly addressing how Lee described his national identity when asked about his Chinese ancestry in Canberra in March 1965.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "Mentions a tie to Malaysia but does not directly describe Lee's national identity in the requested context."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "States a hope about his children's lives in Malaysia, which supports but does not directly answer how he described his national identity."
+          }
+        ]
+      },
+      "contextual_recall": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the first node in retrieval context directly supports the sentence in the expected output, with no unsupportive reasons.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "1st node states 'Lee distinguished his Chinese ancestry from his identity as a Malaysian...' which directly matches the sentence.",
+            "expected_output": "Lee identified as Malaysian and distinguished that nationality from his Chinese ancestry."
+          }
+        ]
+      },
+      "contextual_precision": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the relevant node is ranked first, and all the irrelevant nodes—such as the one about 'Raffles College', the one on British rule and self-government, the one regarding the 2009 text on immigrants forming a Singaporean identity, and the one about the separation press conference—are ranked lower, which is exactly the ideal ordering.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "The document explicitly states 'Lee distinguished his Chinese ancestry from his identity as a Malaysian' and links his children's future to Malaysia, directly supporting the expected output."
+          },
+          {
+            "verdict": "no",
+            "reason": "The text about 'Raffles College' and subjects studied is unrelated to Lee's national identity."
+          },
+          {
+            "verdict": "no",
+            "reason": "The passage discusses British rule and self-government, not Lee's own national identity as Malaysian."
+          },
+          {
+            "verdict": "no",
+            "reason": "This 2009 text about immigrants forming a Singaporean identity does not address Lee's 1965 self-description as Malaysian."
+          },
+          {
+            "verdict": "no",
+            "reason": "The separation press conference discusses Malaysia and merger but does not state Lee's identification as Malaysian."
+          }
+        ]
+      },
+      "faithfulness": {
+        "status": "graded",
+        "score": 0.8,
+        "reason": "The score is 0.80 because the output is largely faithful but adds an unsupported location (Canberra) and reframes 'identity as a Malaysian' as 'national identity', which the retrieval context does not specify.",
+        "verdicts": [
+          {
+            "verdict": "no",
+            "reason": "The retrieval context states that Lee distinguished his Chinese ancestry from his identity as a Malaysian in March 1965, but it does not mention Canberra. The claim adds a location (Canberra) that is not supported by the context, and the context specifies 'identity as a Malaysian' rather than 'national identity'."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          }
+        ]
+      }
+    },
+    "x26a04": {
+      "contextual_precision": {
+        "status": "graded",
+        "score": 0.5,
+        "reason": "The score is 0.50 because relevant nodes are not ranked above irrelevant ones: the first node is irrelevant, as it \"discusses the separation and reasons for it but does not mention water from Johore or a threat to the Federation's security endangering Singapore's water supply,\" yet the second node is relevant since it \"directly states 'Singapore drew water from Johore' and 'He thought a threat to the Federation's security would also endanger Singapore's water supply.'\" The remaining nodes are also irrelevant—the third addresses multiracial policy \"with no mention of water supply or security threats,\" the fourth covers 1962 merger arguments \"but not water from Johore or security threats to water supply,\" and the fifth concerns \"the 2012 European debt crisis and Singaporean exports, unrelated to the 1965 water supply question\"—so ranking the relevant second node below the irrelevant first node caps the score at 0.50.",
+        "verdicts": [
+          {
+            "verdict": "no",
+            "reason": "This document discusses the separation and reasons for it but does not mention water from Johore or a threat to the Federation's security endangering Singapore's water supply."
+          },
+          {
+            "verdict": "yes",
+            "reason": "It directly states 'Singapore drew water from Johore' and 'He thought a threat to the Federation's security would also endanger Singapore's water supply,' matching the expected output."
+          },
+          {
+            "verdict": "no",
+            "reason": "This document covers multiracial policy and reassurance to communities, with no mention of water supply or security threats."
+          },
+          {
+            "verdict": "no",
+            "reason": "It discusses merger arguments from 1962, including autonomy over education, labour, health and social welfare, but not water from Johore or security threats to water supply."
+          },
+          {
+            "verdict": "no",
+            "reason": "It concerns the 2012 European debt crisis and Singaporean exports, unrelated to the 1965 water supply question."
+          }
+        ]
+      },
+      "answer_relevancy": {
+        "status": "graded",
+        "score": 0.8571428571428571,
+        "reason": "The score is 0.86 because the response directly addresses why trouble across the Causeway could leave Singapore's taps at risk, but it includes an irrelevant statement about emotional pain over separation and belief in merger, which slightly detracts from the overall relevancy.",
+        "verdicts": [
+          {
+            "verdict": "borderline",
+            "reason": "Provides context about continued cooperation after separation but does not directly explain why trouble across the Causeway threatened Singapore's water supply."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "Mentions wider ties but only indirectly relates to the specific mechanism of water risk."
+          },
+          {
+            "verdict": "no",
+            "reason": "Talks about emotional pain over separation and belief in merger, unrelated to why trouble across the Causeway endangered Singapore's taps."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "Frames water risk as part of wider interdependence but does not directly answer the causal question."
+          }
+        ]
+      },
+      "contextual_recall": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because both sentences in the expected output are fully supported by node 2 in retrieval context, which states Singapore drew water from Johore and that Lee thought a threat to the Federation's security would endanger Singapore's water supply.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "2nd node states 'Singapore drew water from Johore'.",
+            "expected_output": "Singapore obtained water from Johore in Malaysia. Lee believed that a threat to the Federation's security could therefore put Singapore's water supply at risk."
+          },
+          {
+            "verdict": "yes",
+            "reason": "2nd node states 'He thought a threat to the Federation's security would also endanger Singapore's water supply.'",
+            "expected_output": "Singapore obtained water from Johore in Malaysia. Lee believed that a threat to the Federation's security could therefore put Singapore's water supply at risk."
+          }
+        ]
+      },
+      "faithfulness": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because there are no contradictions — the actual output is fully faithful to the retrieval context. Excellent work!",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context states Singapore drew water from Johore and that Lee thought a threat to the Federation's security would endanger Singapore's water supply, but it does not explicitly say Lee saw trouble across the Causeway as 'not a distant matter' or that 'Singapore's taps depended on Johore' in those terms."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context describes the water risk and close ties, but it does not state that Lee viewed the water risk as part of a wider interdependence he did not want severed."
+          }
+        ]
+      }
+    },
+    "x26a05": {
+      "contextual_precision": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the relevant node is ranked first, and all the irrelevant nodes are ranked below it. Specifically, the first node in retrieval contexts directly addresses Lee's hope for a 'looser federation' to ease tensions, while the remaining nodes discuss unrelated topics such as multiracial equality, post-independence cooperation, 1962 merger arguments, and regional power balance, making them correctly ranked lower than the relevant node.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "The text directly states 'Lee said he had hoped a looser federation could ease tensions between communities,' which matches the expected output."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text discusses multiracial equality and reassurance to Malays, not a looser federation as an alternative to breaking up Malaysia."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text covers cooperation with Malaysia after independence and water supply concerns, not Lee's hope for a looser federation to ease tensions."
+          },
+          {
+            "verdict": "no",
+            "reason": "The text mentions Lee's arguments for merger and autonomy in 1962, but does not mention a looser federation as a hoped alternative."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text is about regional power balance and smaller Asian countries' autonomy, unrelated to Lee's hopes regarding Malaysia's communities."
+          }
+        ]
+      },
+      "faithfulness": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because there are no contradictions—the actual output is fully faithful to the retrieval context. Great work!",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The retrieval context only mentions that Lee hoped a looser federation could ease tensions; it does not document that he preferred a more flexible federal arrangement over a break-up. This interpretation is not directly supported by the context."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          }
+        ]
+      },
+      "answer_relevancy": {
+        "status": "graded",
+        "score": 0.7142857142857143,
+        "reason": "The score is 0.71 because the output includes irrelevant details about Lee's emotional response and a meta-comment about an unanswered question, which detract from directly addressing the alternative Lee hoped for, though it still partially covers the topic.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "It provides supporting information about the lack of details on the alternative, but does not directly answer what the alternative was."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "It provides context about Lee's acceptance of risks, but does not directly address the alternative he hoped for."
+          },
+          {
+            "verdict": "no",
+            "reason": "It describes Lee's emotional response to separation, not the alternative he hoped for."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "It notes the absence of details about the alternative, which is related but not a direct answer."
+          },
+          {
+            "verdict": "no",
+            "reason": "It states that part of the question is unanswered, which is not relevant to addressing the input."
+          }
+        ]
+      },
+      "contextual_recall": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the expected output sentence is directly supported by node 1 in retrieval context, which states that Lee had hoped a looser federation could ease tensions between communities.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "1st node states 'Lee said he had hoped a looser federation could ease tensions between communities', directly matching the sentence.",
+            "expected_output": "He had hoped that a looser federation would ease tensions between communities."
+          }
+        ]
+      }
+    },
+    "x26a06": {
+      "answer_relevancy": {
+        "status": "graded",
+        "score": 0.2,
+        "reason": "The score is 0.20 because the actual output mostly provides general context about Singapore's independence, public messages, cultural freedoms, and unity rather than directly answering what Lee told Malays about the help promised, with each statement missing the specific focus of the question.",
+        "verdicts": [
+          {
+            "verdict": "no",
+            "reason": "This statement provides general context about Singapore's independence but does not answer what Lee told Malays about the help promised."
+          },
+          {
+            "verdict": "no",
+            "reason": "This statement mentions a general message to the public but does not specifically address what Lee told Malays about the help promised."
+          },
+          {
+            "verdict": "no",
+            "reason": "This statement is about cultural and religious freedoms, not about the help promised to Malays."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "no",
+            "reason": "This statement is a general call for unity and does not address the specific promise of help to Malays."
+          }
+        ]
+      },
+      "contextual_precision": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the first node in retrieval contexts is relevant, directly stating that Lee reassured Malays his government would continue the help it had promised them, and all irrelevant nodes are ranked lower—such as the second node about cooperation with Malaysia and water supply, the third node about funding Lee's law studies, the fourth node about Lee's decision to separate without mentioning the promised help, and the fifth node about immigrant children forming a Singaporean identity.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "The text directly states 'He reassured Malays that his government would continue the help it had promised them', matching the expected output."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text discusses cooperation with Malaysia and water supply, not what Lee told Malays about promised help."
+          },
+          {
+            "verdict": "no",
+            "reason": "The text is about funding Lee's law studies in Britain, unrelated to promises of help to Malays."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text explains Lee's decision to separate and his distress, but does not mention telling Malays about continuing promised help."
+          },
+          {
+            "verdict": "no",
+            "reason": "The text is about immigrant children forming a Singaporean identity, irrelevant to the question."
+          }
+        ]
+      },
+      "faithfulness": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because there are no contradictions, indicating the actual output is perfectly faithful to the retrieval context. Excellent work!",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The retrieval context does not mention Lee telling the public that people could keep their own languages, cultures and religions."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          }
+        ]
+      },
+      "contextual_recall": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the first node in retrieval context fully supports the expected output by stating that Lee reassured Malays his government would continue the help it had promised them.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "1st node states 'He reassured Malays that his government would continue the help it had promised them'.",
+            "expected_output": "Lee assured Malays that his government would continue the help it had promised them."
+          }
+        ]
+      }
+    },
+    "x26a07": {
+      "answer_relevancy": {
+        "status": "graded",
+        "score": 0.5714285714285714,
+        "reason": "The score is 0.57 because the output includes statements that are meta-commentary about record limits and paraphrasing, rather than directly addressing factors that increased Lee's hope about India. These irrelevant remarks lower relevancy, though the answer still contains some relevant content.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "It is a general observation about reform but does not explain what made Lee more hopeful."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "no",
+            "reason": "It comments on the limits of the records rather than providing a reason for increased hope."
+          },
+          {
+            "verdict": "no",
+            "reason": "It is about the lack of exact wording, not about factors increasing hope."
+          },
+          {
+            "verdict": "no",
+            "reason": "It is a meta-comment about the paraphrase, not a substantive reason for hope."
+          }
+        ]
+      },
+      "contextual_precision": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the first node in the retrieval contexts directly explains Lee's 2005 reassessment of India, citing that 'governments of different parties had kept to the reform course begun in 1991, despite changes of pace, and that the Indian middle class had grown.' All remaining nodes are irrelevant—covering 'how to pay for him to read law in Britain,' 'the economic outlook in 2012,' migration and communication advances, and Singapore's separation from Malaysia in 1965—and they are correctly ranked below the only relevant node, so the relevant node sits at the very top.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "This document directly answers the question by stating that 'In New Delhi in 2005 he revised that assessment' and that 'governments of different parties had kept to the reform course begun in 1991, despite changes of pace, and that the Indian middle class had grown,' which matches the expected output."
+          },
+          {
+            "verdict": "no",
+            "reason": "The text discusses 'how to pay for him to read law in Britain' and wartime finances, which is unrelated to Lee's 2005 views on India's reforms or middle class."
+          },
+          {
+            "verdict": "no",
+            "reason": "The document concerns 'the economic outlook in 2012' and Singaporean exports amid the Greek debt crisis, not Lee's 2005 reassessment of India."
+          },
+          {
+            "verdict": "no",
+            "reason": "The text covers migration and communication advances, which do not address why Lee was more hopeful about India in 2005."
+          },
+          {
+            "verdict": "no",
+            "reason": "The document is about Singapore's separation from Malaysia in 1965 and has no bearing on Lee's 2005 views on India."
+          }
+        ]
+      },
+      "faithfulness": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because there are no contradictions—the actual output is fully faithful to the retrieval context. Excellent work!",
+        "verdicts": [
+          {
+            "verdict": "borderline",
+            "reason": "The context states Lee revised his assessment of India in 2005 but does not specify that he said he had been too pessimistic in his 2000 memoir; the memoir is said to judge India had yet to fulfil its potential, but the exact revision content is not given."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context does not provide the speaker's exact words, but the claim asserts that the records do not give the exact words; this is about the records rather than a fact in the context, so it is uncertain."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context does not explicitly state that the passage is a paraphrase of the speaker's documented view; it is a meta-claim about the passage, not directly supported or contradicted."
+          }
+        ]
+      },
+      "contextual_recall": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because both sentences in the expected output are directly supported by node 1 in the retrieval context: the first sentence aligns with the statement about successive governments keeping reform course from 1991 despite pace changes, and the second sentence matches the growth of India's middle class.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "1st node: 'governments of different parties had kept to the reform course begun in 1991, despite changes of pace'",
+            "expected_output": "Successive governments of different parties had kept up reforms begun in 1991, though the pace varied. India's middle class had grown."
+          },
+          {
+            "verdict": "yes",
+            "reason": "1st node: 'the Indian middle class had grown'",
+            "expected_output": "Successive governments of different parties had kept up reforms begun in 1991, though the pace varied. India's middle class had grown."
+          }
+        ]
+      }
+    },
+    "x26a08": {
+      "contextual_precision": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the only relevant node sits at the very top of the retrieval contexts, ranked first, directly stating that 'He saw a future place for India in APEC once it had built extensive economic ties across the Pacific.' All the irrelevant nodes are ranked below it — the second node discusses regional peace among major powers with no mention of India or APEC, the third focuses on manufacturing and infrastructure needs rather than APEC conditions, the fourth concerns Singapore's separation from Malaysia, and the fifth addresses an electricity grid among Singapore, Malaysia, and Indonesia. With the relevant node ranked above every irrelevant node, the precision is perfect.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "This document directly states that 'He saw a future place for India in APEC once it had built extensive economic ties across the Pacific,' which matches the expected output."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text discusses regional peace and shared responsibilities among major powers but makes no mention of India, APEC, or economic ties across the Pacific."
+          },
+          {
+            "verdict": "no",
+            "reason": "This passage focuses on India's manufacturing and infrastructure needs, not on conditions for joining APEC."
+          },
+          {
+            "verdict": "no",
+            "reason": "This document concerns Singapore's separation from Malaysia and water supply, entirely unrelated to India and APEC."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text discusses an interconnected electricity grid among Singapore, Malaysia, and Indonesia, with no reference to India or APEC."
+          }
+        ]
+      },
+      "answer_relevancy": {
+        "status": "graded",
+        "score": 0.5714285714285714,
+        "reason": "The score is 0.57 because the output includes several irrelevant statements about manufacturing investment, infrastructure, and worker training, which do not directly address what Lee thought India would need before joining APEC. These off-topic discussions reduce relevancy, but the response still partially addresses the question, hence the moderate score.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "This statement does not directly address the question but provides contextual information about the records' limitations."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "This statement clarifies what was not discussed, which is adjacent to the question but not directly answering it."
+          },
+          {
+            "verdict": "no",
+            "reason": "This statement discusses unrelated topics such as manufacturing investment, infrastructure, and worker training, which are not directly relevant to APEC membership conditions."
+          },
+          {
+            "verdict": "no",
+            "reason": "This statement explicitly disconnects the other records from APEC membership, making it irrelevant to the question."
+          },
+          {
+            "verdict": "no",
+            "reason": "This statement expresses uncertainty about unrelated prerequisites, not addressing the APEC membership question."
+          }
+        ]
+      },
+      "contextual_recall": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the first node in retrieval context directly supports the expected output by stating Lee saw a future place for India in APEC once it had built extensive economic ties across the Pacific.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "1st node states Lee 'saw a future place for India in APEC once it had built extensive economic ties across the Pacific.'",
+            "expected_output": "Lee saw extensive economic ties across the Pacific as the condition for India eventually joining APEC."
+          }
+        ]
+      },
+      "faithfulness": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because there are no contradictions, indicating the actual output is perfectly faithful to the retrieval context.",
+        "verdicts": [
+          {
+            "verdict": "borderline",
+            "reason": "The claim attributes the statement to 'I' (Lee) in a 2005 Nehru Memorial Lecture, but the context only says Lee 'saw a future place for India in APEC once it had built extensive economic ties across the Pacific' without specifying the lecture or venue; the specific attribution is not backed by the context."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context states Lee saw a future place for India in APEC under that condition, but does not describe it as a 'condition for eventual membership' presented by Lee; the claim adds framing not directly supported."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context does not mention the extent of records or Lee's thinking beyond that condition, so this claim is not backed up by the retrieval context."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context does not discuss timetables, formal criteria, or views of existing APEC members, so this claim about what records show is not supported by the context."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context separately mentions India's need for manufacturing investment, infrastructure, and worker training, and APEC membership, but does not state whether the records connect them; this claim is not backed up by the context."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context does not address whether Lee treated these as prerequisites for APEC membership, so this claim is uncertain and not backed by the context."
+          }
+        ]
+      }
+    },
+    "x26a09": {
+      "answer_relevancy": {
+        "status": "graded",
+        "score": 0.9,
+        "reason": "The score is 0.90 because the response largely addresses the question about why Lee wanted India to create factory jobs despite its software success, but it includes one irrelevant meta-comment about the availability of records that does not directly answer the question, preventing a higher score.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "This statement explains a prerequisite for the factory job creation Lee advocated, but it does not directly answer why Lee wanted India to create factory jobs."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "This statement explains a prerequisite for the factory job creation Lee advocated, but it does not directly answer why Lee wanted India to create factory jobs."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "This statement gives examples of infrastructure factories need, which supports the context of factory job creation but does not directly address Lee's motivation."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "This statement gives examples of infrastructure factories need, which supports the context of factory job creation but does not directly address Lee's motivation."
+          },
+          {
+            "verdict": "no",
+            "reason": "This statement is a meta-comment about the availability of records and does not address why Lee wanted India to create factory jobs."
+          }
+        ]
+      },
+      "contextual_precision": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the only relevant node, the first node in retrieval contexts, is ranked at the very top and directly explains that Lee argued India's software and services industries alone could not provide the jobs the country needed, while all the irrelevant nodes—such as the second node about paying for him to read law in Britain, the third node about the Greek debt crisis, the fourth node about a wartime glue-making venture, and the fifth node about merger-driven factory jobs for Singapore—are ranked below it. Perfect precision, nicely done!",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "The text directly states 'Lee argued in 2005 that India's software and services industries alone could not provide the jobs the country needed' and urged India to attract manufacturing investment, matching the expected output."
+          },
+          {
+            "verdict": "no",
+            "reason": "The text discusses 'how to pay for him to read law in Britain' and wartime finances, which is unrelated to India's job creation or software businesses."
+          },
+          {
+            "verdict": "no",
+            "reason": "The text concerns 'the Greek debt crisis' and Singaporean exports in 2012, not Lee's views on India's software businesses or factory jobs."
+          },
+          {
+            "verdict": "no",
+            "reason": "The text describes Lee's wartime glue-making venture with 'Stikfas', which has no relevance to India's software industry or job creation."
+          },
+          {
+            "verdict": "no",
+            "reason": "The text mentions Lee arguing that merger could bring 'factory jobs' for Singapore, but it does not address India, its software businesses, or the reason for creating factory jobs there."
+          }
+        ]
+      },
+      "faithfulness": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because there are no contradictions at all—the actual output is fully aligned with the retrieval context, which is excellent work!",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The retrieval context does not mention that a thriving software sector creates wealth but does not absorb the vast numbers of people who need work. This is an inference not directly supported by the context."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The retrieval context does not state whether further detail on India's software businesses was recorded or not, so this claim is not backed up by the context."
+          }
+        ]
+      },
+      "contextual_recall": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is directly supported by the 1st node in retrieval context, which states that India's software and services industries alone could not provide the jobs the country needed—a perfect match!",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "1st node in the retrieval context states: 'Lee argued in 2005 that India's software and services industries alone could not provide the jobs the country needed.'",
+            "expected_output": "He thought software and other services alone could not generate enough jobs for India."
+          }
+        ]
+      }
+    },
+    "x26a10": {
+      "contextual_precision": {
+        "status": "not_applicable",
+        "reason": "No source-backed reference."
+      },
+      "contextual_recall": {
+        "status": "not_applicable",
+        "reason": "No source-backed reference."
+      },
+      "answer_relevancy": {
+        "status": "graded",
+        "score": 0.75,
+        "reason": "The score is 0.75 because the output correctly addresses the water quantity question, but it also discusses other records unrelated to the input, which slightly reduces relevancy.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "no",
+            "reason": "Discusses other records not related to the water quantity question, so it does not help address the input."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          }
+        ]
+      },
+      "faithfulness": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because there are no contradictions, indicating the actual output is completely faithful to the retrieval context. Great job!",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The retrieval context does mention that Singapore drew water from Johore and traded extensively with Malaya, Sabah, and Sarawak, and no quantity in litres per day is present in the provided contexts. However, the claim specifies 'The 9 August 1965 press conference record,' which is not explicitly identified in the retrieval context, so it cannot be confirmed that these facts come from that particular record."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The retrieval context includes records on the separation decision (e.g., Lee's call for cooperation, acceptance of risks, distress over separation), multiracial policy (e.g., reassurance to Malays, urging unity), Lee's law studies (e.g., funding with his mother), and a later energy proposal (e.g., interconnected grid, national differences). However, the claim that these are 'the other records' is an interpretation not directly stated in the provided contexts."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The retrieval context does not provide any specific daily volume for water, and no record supplies such a number. However, the claim that 'none of the other records supplies the missing number' is a negative assertion that cannot be directly verified from the provided contexts alone."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The retrieval context contains no specific daily volume for water, so a specific daily volume cannot be supported from the provided records. However, the claim refers to 'this archive,' which may include records beyond the retrieval context, making it not directly contradicted but not fully backed up either."
+          }
+        ]
+      }
+    },
+    "x26a11": {
+      "answer_relevancy": {
+        "status": "graded",
+        "score": 0.8888888888888888,
+        "reason": "The score is 0.89 because the response largely addresses how Lee's family could afford to send him to Britain, but includes a speculative statement that is irrelevant to the specific question, preventing a perfect score.",
+        "verdicts": [
+          {
+            "verdict": "borderline",
+            "reason": "General statement about records being partial, not directly addressing how the family afforded Britain."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "Meta-commentary about records' limitations, not directly answering the affordability question."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "Notes missing total cost, but does not explain how they afforded it."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "Notes missing exact amounts, but does not explain affordability."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "Notes missing transfer details, not directly about how they afforded it."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "Notes missing information on other financial aid, but does not provide an answer."
+          },
+          {
+            "verdict": "no",
+            "reason": "Statement about speculation, irrelevant to the specific question."
+          }
+        ]
+      },
+      "faithfulness": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because there are no contradictions, indicating the actual output is fully faithful to the retrieval context.",
+        "verdicts": [
+          {
+            "verdict": "borderline",
+            "reason": "The context provides some details about finances but does not explicitly state whether the records give only a partial answer; this is an interpretive claim not directly supported or contradicted."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context says the savings and jewellery 'could be combined' with earnings, which is tentative; the claim states they were combined as fact, which is not directly confirmed."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context does not indicate whether that is all the records say about the family's means; this is an unsupported assertion."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context does not mention the total cost or whether records provide it, so this claim is not backed up."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context does not specify the exact amount of the mother's savings, but it also does not state that records omit this detail."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context does not mention the value of the jewellery or whether records provide it."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context does not describe how the money was transferred and spent, but it also does not state that records are silent on this."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context does not mention scholarships, loans, or help from relatives, but it does not explicitly say records are silent on these."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context does not support the claim that anything more specific would be a guess; this is speculative and not addressed."
+          }
+        ]
+      },
+      "contextual_recall": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the expected output is fully supported by the 1st node in retrieval context, which directly states that her savings and jewellery could be combined with his earnings from contract work and the wartime black market.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "1st node states 'Her savings and jewellery could be combined with his earnings from contract work and the wartime black market.'",
+            "expected_output": "Lee and his mother planned to combine her savings and jewellery with his earnings from contract work and the black market."
+          }
+        ]
+      },
+      "contextual_precision": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the only relevant node is ranked first in the retrieval contexts, and all subsequent nodes are irrelevant. Specifically, the first node directly answers the question by stating 'Her savings and jewellery could be combined with his earnings from contract work and the wartime black market,' which matches the expected output. The second node discusses Lee's travel and admission to Cambridge but does not mention funding, so it should be ranked lower. The third node discusses the impact of the occupation on Lee's political beliefs, not funding, so it should be ranked lower. The fourth node discusses Lee's identity and ancestry, unrelated to funding, so it should be ranked lower. The fifth node discusses Choo's scholarship and Cambridge admission, not Lee's funding sources, so it should be ranked lower. Thus, all irrelevant nodes are correctly ranked below the relevant node.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "This directly answers the question by stating 'Her savings and jewellery could be combined with his earnings from contract work and the wartime black market,' which matches the expected output."
+          },
+          {
+            "verdict": "no",
+            "reason": "The text discusses Lee's travel in London and his admission to Cambridge, but does not mention funding or affordability."
+          },
+          {
+            "verdict": "no",
+            "reason": "The text discusses the impact of the occupation on Lee's political beliefs, not how his family funded his legal training."
+          },
+          {
+            "verdict": "no",
+            "reason": "The text discusses Lee's identity and ancestry, which is unrelated to funding his law studies."
+          },
+          {
+            "verdict": "no",
+            "reason": "The text discusses Choo's scholarship and Cambridge admission, not Lee's funding sources."
+          }
+        ]
+      }
+    },
+    "x26a12": {
+      "answer_relevancy": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the response is perfectly relevant to the question, with no irrelevant statements present.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The statement describes a visit to Cambridge and an introduction, which may be part of the decision process but does not directly explain why Cambridge was more appealing than London."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The offer of a place is a factual event that could contribute to appeal, but it does not directly compare Cambridge to London or explain the appeal."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The statement notes the lack of records about further reasons, which is meta-information and not directly relevant to the reasons themselves."
+          }
+        ]
+      },
+      "contextual_precision": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the first node in retrieval contexts is highly relevant, containing the exact information that travelling around London left Lee too tired to study and that his lecturer described Cambridge as a quieter university town. All remaining nodes in retrieval contexts are irrelevant, each discussing unrelated topics such as British rule, the Queen's Scholarship, Raffles College subjects, and Singapore's language choice, so they are correctly ranked below the relevant first node.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "The text states 'Travelling around London left Lee too tired to study in peace' and 'His law lecturer Glanville Williams described Cambridge as a quieter university town', directly matching the expected output."
+          },
+          {
+            "verdict": "no",
+            "reason": "The text discusses Lee's view on British rule and the Japanese occupation, which is unrelated to why Cambridge appealed to him over London for law study."
+          },
+          {
+            "verdict": "no",
+            "reason": "The text is about Choo winning a Queen's Scholarship and obtaining a Cambridge place, not about Lee's reasons for preferring Cambridge over London."
+          },
+          {
+            "verdict": "no",
+            "reason": "The text mentions Lee's Raffles College subjects during the Japanese capture, which has no relevance to his study preferences in England."
+          },
+          {
+            "verdict": "no",
+            "reason": "The text explains Singapore's choice of English as a common language, which is unrelated to Lee's personal study decisions."
+          }
+        ]
+      },
+      "faithfulness": {
+        "status": "graded",
+        "score": 0.8571428571428571,
+        "reason": "The score is 0.86 because the output incorrectly attributes a statement to a personal interaction with Glanville Williams, whereas the context only says he described Cambridge as a quieter university town, without indicating he told the speaker this.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "no",
+            "reason": "The context states that Glanville Williams 'described Cambridge as a quieter university town', not that he told the speaker this."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context mentions Cambridge's calm (quieter university town) and Thatcher's offer of a place, but does not state that these were what made Cambridge more appealing than staying in London."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context does not address whether records omit further reasons such as comparisons of law teaching; this is speculative and not confirmed by the context."
+          }
+        ]
+      },
+      "contextual_recall": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because both sentences in the expected output are fully supported by the first node in retrieval context, which explicitly mentions that travelling around London left Lee too tired to study and that his law lecturer described Cambridge as a quieter university town.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "1st node states 'Travelling around London left Lee too tired to study in peace.'",
+            "expected_output": "Travel in London exhausted him and left little energy for study. A lecturer described Cambridge as a quieter university town."
+          },
+          {
+            "verdict": "yes",
+            "reason": "1st node states 'His law lecturer Glanville Williams described Cambridge as a quieter university town.'",
+            "expected_output": "Travel in London exhausted him and left little energy for study. A lecturer described Cambridge as a quieter university town."
+          }
+        ]
+      }
+    },
+    "x26a13": {
+      "contextual_precision": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the only relevant node in the retrieval contexts is ranked first, ahead of all irrelevant nodes, so the ranking perfectly prioritizes useful information over noise.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "This directly addresses the question by stating 'He argued that the island was too small to keep industrial pollution confined to one district,' which matches the expected output."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text discusses Singapore's separation from Malaysia and community tensions, not pollution or neighbourhood cleanliness."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text talks about cooperation with Malaysia and water supply, unrelated to industrial pollution or neighbourhood cleanliness."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text is about funding Lee's law studies in Britain, completely unrelated to pollution or neighbourhood cleanliness."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text covers merger arguments about citizenship and economic opportunities, not pollution or keeping neighbourhoods clean."
+          }
+        ]
+      },
+      "answer_relevancy": {
+        "status": "graded",
+        "score": 0.7777777777777778,
+        "reason": "The score is 0.78 because the response includes a statement about economic motives for cleanliness and a meta-statement about records not detailing physical pathways, which are irrelevant to the question of why keeping one neighbourhood clean would be difficult despite factories polluting elsewhere. These irrelevant statements lower the score, but it remains fairly high since the core explanation is likely relevant.",
+        "verdicts": [
+          {
+            "verdict": "borderline",
+            "reason": "General statement about wanting Singapore clean from the start; does not directly address why keeping one neighbourhood clean would be difficult due to factories polluting another part."
+          },
+          {
+            "verdict": "no",
+            "reason": "Statement about economic motives for cleanliness; unrelated to the difficulty of keeping one neighbourhood clean when factories pollute elsewhere."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "Meta-statement about records describing size argument and economic motive; does not directly explain the difficulty of keeping one neighbourhood clean when factories pollute another part."
+          },
+          {
+            "verdict": "no",
+            "reason": "Meta-statement about records not detailing physical pathways; does not address the reasoning for why keeping one neighbourhood clean would be difficult."
+          }
+        ]
+      },
+      "faithfulness": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because there are no contradictions at all—the actual output aligns perfectly with the retrieval context. Great job staying fully faithful to the source information!",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The claim elaborates on why keeping one neighbourhood clean would be difficult (pollution not respecting boundaries), but the retrieval context only states Lee argued the island was too small to keep industrial pollution confined to one district. The specific reasoning about boundaries is not directly stated in the context."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The claim adds that air and water move across a small island, tainting the whole, which is not explicitly mentioned in the retrieval context. The context only says Lee argued the island was too small to confine industrial pollution to one district."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The retrieval context does not contain information about what the records do or do not record regarding spelling out physical pathways of pollution, so this claim is not backed up by the context."
+          }
+        ]
+      },
+      "contextual_recall": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the expected output is fully supported by the first node in retrieval context, which states that the island was too small to keep industrial pollution confined to one district, aligning perfectly with the sentence in the expected output.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "1st node: 'He argued that the island was too small to keep industrial pollution confined to one district.'",
+            "expected_output": "He argued that pollution in one district would affect others on a small island."
+          }
+        ]
+      }
+    },
+    "x26a14": {
+      "answer_relevancy": {
+        "status": "graded",
+        "score": 0.6,
+        "reason": "The score is 0.60 because the actual output included discussions about solar power, which are irrelevant to the question focused on wind or tidal power. However, the answer still partially addressed the relevant topic, preventing a lower score.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "no",
+            "reason": "This statement discusses solar power, which is not part of the question about wind or tidal power."
+          },
+          {
+            "verdict": "no",
+            "reason": "This statement discusses solar power, which is not part of the question about wind or tidal power."
+          }
+        ]
+      },
+      "faithfulness": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because there are no contradictions, indicating the actual output is fully faithful to the retrieval context.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          }
+        ]
+      },
+      "contextual_precision": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the only relevant node is ranked first in the retrieval contexts, while all subsequent nodes are irrelevant to the question. Specifically, the second node discusses an interconnected electricity grid and gas pipelines, the third node focuses on Lee's vision of a clean, green Singapore and pollution control, the fourth node covers Singapore's separation from Malaysia and water supply from Johore, and the fifth node addresses smaller Asian countries and regional power balance—none of which relate to Lee's doubts about wind or tidal power. Since the relevant node is ranked higher than all irrelevant nodes, the contextual precision is perfect.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "The text directly answers the question by stating 'Singapore lacked strong winds, large estuaries and substantial tides' and that 'Lee saw little potential for local wind or tidal power.'"
+          },
+          {
+            "verdict": "no",
+            "reason": "The text discusses an interconnected electricity grid and gas pipelines, which is unrelated to Lee's doubts about wind or tidal power."
+          },
+          {
+            "verdict": "no",
+            "reason": "The text focuses on Lee's vision of a clean, green Singapore and pollution control, not on wind or tidal power limitations."
+          },
+          {
+            "verdict": "no",
+            "reason": "The text is about Singapore's separation from Malaysia and water supply from Johore, which does not address wind or tidal power."
+          },
+          {
+            "verdict": "no",
+            "reason": "The text discusses smaller Asian countries and regional power balance, unrelated to Lee's doubts about wind or tidal power in Singapore."
+          }
+        ]
+      },
+      "contextual_recall": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the expected output about weak winds, limited tides, and the absence of large estuaries is fully supported by the 1st node in retrieval context, which cites Singapore's lack of strong winds, large estuaries, and substantial tides—making this a perfect match!",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "1st node in the retrieval context states Lee saw little potential for local wind or tidal power because 'Singapore lacked strong winds, large estuaries and substantial tides'...",
+            "expected_output": "He pointed to weak winds, limited tides and the absence of large estuaries."
+          }
+        ]
+      }
+    },
+    "x26a15": {
+      "answer_relevancy": {
+        "status": "graded",
+        "score": 0.7142857142857143,
+        "reason": "The score is 0.71 because while the response correctly identifies that Lee wanted the three countries to connect their electricity grids for energy exchange, it includes irrelevant statements about Singapore's energy pricing policy and fuel conservation incentives that are unrelated to the specific question asked.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "Mentions an obstacle but does not specify the connection method, so it is only tangentially related."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "Provides context about differences in energy subsidies and prices, not directly about what Lee wanted to connect."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "Elaborates on the obstacle to exchange, but does not answer what Lee wanted to connect."
+          },
+          {
+            "verdict": "no",
+            "reason": "Discusses Singapore's energy pricing policy, unrelated to the question of connecting the three countries."
+          },
+          {
+            "verdict": "no",
+            "reason": "Discusses incentive to conserve fuel, unrelated to the question of connecting the three countries."
+          }
+        ]
+      },
+      "contextual_precision": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the only relevant node is ranked first in the retrieval contexts, with the first node explicitly stating that Lee proposed an interconnected electricity grid and gas pipelines for Singapore, Malaysia, and Indonesia to exchange energy. All other nodes are irrelevant and correctly ranked below it: the second node discusses cooperation with Malaysia and water supply but not energy exchange, the third focuses on local energy resources, the fourth covers a clean, green Singapore, and the fifth addresses political and economic arguments for merger with Malaysia.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "The text explicitly states 'Lee proposed an interconnected electricity grid and gas pipelines so that Singapore, Malaysia and Indonesia could exchange energy', directly answering the question."
+          },
+          {
+            "verdict": "no",
+            "reason": "This document discusses cooperation with Malaysia and water supply, but does not mention electricity grids or gas pipelines for energy exchange, making it only tangentially related at best."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text focuses on local energy resources like wind, tidal, and solar power, and does not address connecting Malaysia, Indonesia, and Singapore for energy exchange."
+          },
+          {
+            "verdict": "no",
+            "reason": "This document talks about creating a clean, green Singapore and business environment, with no reference to regional energy connections or exchange."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text covers political and economic arguments for merger with Malaysia, but does not mention shared electricity grids or gas pipelines for energy exchange."
+          }
+        ]
+      },
+      "faithfulness": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because there are no contradictions—the actual output aligns perfectly with the retrieval context. Great job staying faithful to the source material!",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context states Lee identified national differences in energy subsidies and prices as an obstacle, but it does not explicitly say these differences stood in the way of a working regional exchange."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context says Lee described higher prices as an incentive for Singaporeans to conserve fuel, but it does not mention discipline or framing higher prices as a useful discipline."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          }
+        ]
+      },
+      "contextual_recall": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the first node in retrieval context directly states Lee proposed an interconnected electricity grid and gas pipelines, perfectly matching the expected output.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "The 1st node in the retrieval context states Lee proposed an interconnected electricity grid and gas pipelines, which matches the sentence.",
+            "expected_output": "He proposed a shared electricity grid and gas pipelines."
+          }
+        ]
+      }
+    },
+    "x26a16": {
+      "answer_relevancy": {
+        "status": "graded",
+        "score": 0.6,
+        "reason": "The score is 0.60 because the output partially addresses the question by mentioning English, but it focuses on the civil service's use of English and administrative practices rather than directly answering which language Lee said was chosen for the national anthem, making those statements irrelevant.",
+        "verdicts": [
+          {
+            "verdict": "borderline",
+            "reason": "Mentions Malay being chosen, but as the national language rather than the national anthem."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "Discusses official language status generally but does not address which language was chosen for the national anthem."
+          },
+          {
+            "verdict": "no",
+            "reason": "Addresses the civil service's use of English, not the language chosen for the national anthem."
+          },
+          {
+            "verdict": "no",
+            "reason": "Addresses administrative practice of the civil service, irrelevant to the national anthem language."
+          }
+        ]
+      },
+      "contextual_precision": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the first node in the retrieval contexts directly answers the question by stating that Malay was chosen for the national anthem, and all subsequent nodes are irrelevant and correctly ranked lower.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "The text explicitly states 'Lee recalled that Malay was chosen as Singapore's national language and for its national anthem,' directly answering the question."
+          },
+          {
+            "verdict": "no",
+            "reason": "It discusses why English was chosen as a common language, not which language was chosen for the national anthem."
+          },
+          {
+            "verdict": "no",
+            "reason": "It focuses on using Mandarin at home and English exposure, unrelated to the national anthem language."
+          },
+          {
+            "verdict": "no",
+            "reason": "It talks about folk stories and cultural values, not the national anthem language."
+          },
+          {
+            "verdict": "no",
+            "reason": "It describes Lee's language abilities and practice, with no mention of the national anthem language."
+          }
+        ]
+      },
+      "faithfulness": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because there are no contradictions; the output is perfectly faithful to the retrieval context.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          }
+        ]
+      },
+      "contextual_recall": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the first node in retrieval context directly supports the statement that Malay was the national language and the language of the national anthem, with no unsupported elements.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "1st node directly states 'Malay was chosen as Singapore's national language and for its national anthem.'",
+            "expected_output": "Malay was the national language and the language of the national anthem."
+          }
+        ]
+      }
+    },
+    "x26a17": {
+      "answer_relevancy": {
+        "status": "graded",
+        "score": 0.8333333333333334,
+        "reason": "The score is 0.83 because the response mostly addresses Lee's rationale for mother-tongue folk stories and the question of whether only that language teaches good values, but it includes an irrelevant statement about identity and English that detracts from full relevancy.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "This statement supports the idea of why Lee wanted children to read folk stories in their mother tongue by mentioning heritage connection, but it does not directly address the specific questions about language and values."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "no",
+            "reason": "This statement is about identity and English, which is not directly relevant to the questions about reading folk stories in the mother tongue or whether only that language could teach good values."
+          }
+        ]
+      },
+      "faithfulness": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because there are no contradictions; the actual output aligns perfectly with the retrieval context, which is excellent work!",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          }
+        ]
+      },
+      "contextual_precision": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the only relevant node in the retrieval contexts is ranked first, directly addressing both parts of the question by stating Lee saw folk stories as a way to teach qualities such as generosity and honesty and said that any language could convey such values. The irrelevant nodes, such as the second node about funding Lee's law studies, the third node about the Speak Mandarin Campaign, the fourth node about smaller Asian countries, and the fifth node about immigrant children forming a Singaporean identity, are all ranked lower, which is ideal for contextual precision.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "This document directly addresses both parts of the question: it states Lee 'saw them as a way to teach qualities such as generosity and honesty and to connect children with their heritage' and 'said that any language could convey such values,' matching the expected output."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text discusses funding Lee's law studies in Britain and wartime finances, which is unrelated to folk stories or language and values."
+          },
+          {
+            "verdict": "no",
+            "reason": "This document is about the Speak Mandarin Campaign and parental language use at home, not about folk stories or teaching values through any language."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text concerns smaller Asian countries and geopolitical balance, with no mention of folk stories, mother tongue, or values education."
+          },
+          {
+            "verdict": "no",
+            "reason": "This document discusses immigrant children forming a Singaporean identity through friendships and school, which is unrelated to folk stories or language and values."
+          }
+        ]
+      },
+      "contextual_recall": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because both sentences in the expected output are directly supported by the first node in retrieval context: sentence 1 aligns with 'teach qualities such as generosity and honesty and to connect children with their heritage' and sentence 2 aligns with 'any language could convey such values'. Excellent contextual recall!",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "1st node says folk stories were 'a way to teach qualities such as generosity and honesty and to connect children with their heritage' — matches passing on values and cultural heritage.",
+            "expected_output": "He valued the stories as a way of passing on values and cultural heritage. He explicitly said values could be taught in any language."
+          },
+          {
+            "verdict": "yes",
+            "reason": "1st node states 'any language could convey such values', matching the claim about values being taught in any language.",
+            "expected_output": "He valued the stories as a way of passing on values and cultural heritage. He explicitly said values could be taught in any language."
+          }
+        ]
+      }
+    },
+    "x26a18": {
+      "contextual_precision": {
+        "status": "not_applicable",
+        "reason": "No source-backed reference."
+      },
+      "contextual_recall": {
+        "status": "not_applicable",
+        "reason": "No source-backed reference."
+      },
+      "answer_relevancy": {
+        "status": "graded",
+        "score": 0.875,
+        "reason": "The score is 0.88 because the response correctly identifies the amount raised, but includes the irrelevant detail about total study costs, which was not asked and does not help answer how much his mother raised.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "It describes the memoir's framing of the funding arrangement but does not directly address the amount of money raised."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "It questions whether the jewellery was sold at all, which relates to the premise but is not directly about the amount raised."
+          },
+          {
+            "verdict": "no",
+            "reason": "The total cost of his studies is not asked about and does not help determine how much his mother raised."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          }
+        ]
+      },
+      "faithfulness": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because there are no contradictions, indicating that the actual output is completely faithful to the retrieval context. Excellent work!",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          }
+        ]
+      }
+    },
+    "x26a19": {
+      "answer_relevancy": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the actual output contains no irrelevant statements and directly addresses every part of the question with excellent focus and clarity.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "Provides additional context about the records but does not directly address who would pay or where the money would come from."
+          }
+        ]
+      },
+      "contextual_precision": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the first node in retrieval contexts is relevant, directly answering who would pay and where the money would come from by mentioning 'Her savings and jewellery could be combined with his earnings from contract work and the wartime black market.' All other nodes are irrelevant and are correctly ranked lower, so the relevant node is ranked higher than all irrelevant nodes.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "The text directly states 'Her savings and jewellery could be combined with his earnings from contract work and the wartime black market,' which answers who would pay and where the money would come from."
+          },
+          {
+            "verdict": "no",
+            "reason": "This document discusses Lee's travel around London and his admission to Cambridge, not the funding for his law studies."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text concerns the 2012 economic outlook and Singaporean exports, unrelated to Lee's law funding."
+          },
+          {
+            "verdict": "no",
+            "reason": "The text mentions Lee's time as a Raffles College student and his subjects, but does not address funding for reading law overseas."
+          },
+          {
+            "verdict": "no",
+            "reason": "This document is about Lee's wife revising his public statements, not about paying for his law studies."
+          }
+        ]
+      },
+      "contextual_recall": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the first node in retrieval context fully supports the expected output, matching all key details about combining savings and jewellery with earnings from contracts and the black market.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "The 1st node states 'Her savings and jewellery could be combined with his earnings from contract work and the wartime black market,' which matches the sentence.",
+            "expected_output": "Lee and his mother would pool her savings and jewellery with money he had earned through contracts and the black market."
+          }
+        ]
+      },
+      "faithfulness": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the actual output is perfectly faithful to the retrieval context, with no contradictions present.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The retrieval context describes the plan but does not explicitly state that amounts were omitted or who formally held or disbursed the funds; this is an inference not directly confirmed by the context."
+          }
+        ]
+      }
+    },
+    "x26a20": {
+      "answer_relevancy": {
+        "status": "graded",
+        "score": 0.6666666666666666,
+        "reason": "The score is 0.67 because the output includes statements about other points from the lecture, such as a recommendation, which are slightly off-topic and do not directly address what changed Lee's assessment, but it still provides relevant information overall.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "no",
+            "reason": "This statement describes another point stressed in the lecture, not what changed Lee's earlier assessment."
+          },
+          {
+            "verdict": "no",
+            "reason": "This statement describes a recommendation made in the lecture, not the reason for revising the assessment."
+          }
+        ]
+      },
+      "faithfulness": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the actual output is perfectly faithful to the retrieval context with no contradictions at all!",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context states Lee pointed out that governments of different parties had kept to the reform course, but does not describe this as what 'moved' the author."
+          },
+          {
+            "verdict": "borderline",
+            "reason": "The context states Lee pointed out that the Indian middle class had grown, but does not describe this as what 'moved' the author."
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          },
+          {
+            "verdict": "yes",
+            "reason": null
+          }
+        ]
+      },
+      "contextual_precision": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the first node in the retrieval contexts is relevant and directly addresses the input by stating that Lee revised his assessment in New Delhi in 2005 due to governments keeping to the reform course and the growth of the Indian middle class, while all subsequent nodes are irrelevant and therefore correctly ranked lower. The relevant node appears before any irrelevant nodes, so the ranking is perfect.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "The text directly states that 'In New Delhi in 2005 he revised that assessment' and explains 'governments of different parties had kept to the reform course begun in 1991, despite changes of pace, and that the Indian middle class had grown,' matching the expected output."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text discusses India's software and services industries and manufacturing investment, not Lee's reassessment of India's prospects or the reasons for changing his earlier view."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text covers India's role in ASEAN, ARF, East Asia Summit, and APEC, which is unrelated to Lee's revised assessment of India's prospects."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text is about smaller Asian countries' political and economic relationships and major power stability, not about Lee's reassessment of India."
+          },
+          {
+            "verdict": "no",
+            "reason": "This text compares China's expressway construction with the American interstate system, which has no relevance to Lee's changed assessment of India's prospects."
+          }
+        ]
+      },
+      "contextual_recall": {
+        "status": "graded",
+        "score": 1.0,
+        "reason": "The score is 1.00 because the first node in retrieval context fully supports the expected output's sentence about continuity of 1991 reforms across government changes and the growing Indian middle class.",
+        "verdicts": [
+          {
+            "verdict": "yes",
+            "reason": "The 1st node in the retrieval context states that Lee pointed out governments kept to the reform course begun in 1991 despite changes of pace, and that the Indian middle class had grown, which directly matches the sentence.",
+            "expected_output": "He pointed to the continuity of reforms begun in 1991 across changes of government and to a growing Indian middle class."
+          }
+        ]
+      }
+    }
+  }
+}

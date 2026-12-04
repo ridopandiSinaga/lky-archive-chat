@@ -1,0 +1,392 @@
+{
+  "model": "deepseek-flash",
+  "archive_sha256": "c4b728fe40fc7b9af43c109c4694b3996babe653655273416d39c57f8c5c652d",
+  "planner_sha256": "b55774b9f34f6b5dc36c4874b6f7fbb97c1a23c527ab80ada3fba86fe3eb39ac",
+  "chat_sha256": "a1e20c25efe59802aaf90bb3c140bc4593c72f9ccb611a4b35ae3f957de6819f",
+  "final_passage_limit": 5,
+  "cases": [
+    {
+      "case": "simple",
+      "question": "Which language was chosen for Singapore's national anthem?",
+      "history": [],
+      "expected_passages": [
+        "bilingual-national-anthem"
+      ],
+      "direct_top5": [
+        "bilingual-national-anthem",
+        "lang-common",
+        "lang-home",
+        "bilingual-folk-stories",
+        "lang-practice"
+      ],
+      "strategy": "search",
+      "queries": [
+        "Which language was chosen for Singapore's national anthem?"
+      ],
+      "planned_top5": [
+        "bilingual-national-anthem",
+        "lang-common",
+        "lang-home",
+        "bilingual-folk-stories",
+        "lang-practice"
+      ],
+      "answer": "Malay was the language chosen for Singapore's national anthem. In my account, Malay was selected as the national language and for the anthem, while Malay, Chinese, Tamil and English all held official status, and the civil service carried on its daily work in English. [1]",
+      "citations": [
+        "bilingual-national-anthem"
+      ],
+      "mode": "archive",
+      "latency_ms": 2061,
+      "usage": {
+        "input_tokens": 1357,
+        "cached_input_tokens": 512,
+        "output_tokens": 110
+      }
+    },
+    {
+      "case": "tangent",
+      "question": "I was taking notes on Cambridge. Different question: which language did Singapore choose for its national anthem? Answer briefly.",
+      "history": [],
+      "expected_passages": [
+        "bilingual-national-anthem"
+      ],
+      "direct_top5": [
+        "bilingual-national-anthem",
+        "lang-common",
+        "bilingual-folk-stories",
+        "lang-home",
+        "canberra-raffles"
+      ],
+      "strategy": "search",
+      "queries": [
+        "Which language did Singapore choose for its national anthem?"
+      ],
+      "planned_top5": [
+        "bilingual-national-anthem",
+        "lang-common",
+        "lang-home",
+        "bilingual-folk-stories",
+        "lang-practice"
+      ],
+      "answer": "Malay was the language chosen for Singapore's national anthem, and Malay was also chosen as the national language. In my recollection, Malay, Chinese, Tamil and English all held official status, while the civil service kept doing its daily work in English. [1]",
+      "citations": [
+        "bilingual-national-anthem"
+      ],
+      "mode": "archive",
+      "latency_ms": 2277,
+      "usage": {
+        "input_tokens": 2310,
+        "cached_input_tokens": 1280,
+        "output_tokens": 209
+      }
+    },
+    {
+      "case": "independent",
+      "question": "Kenapa Lee memilih Cambridge untuk kuliah hukum? Lalu, bahasa apa yang dipakai untuk lagu kebangsaan Singapura?",
+      "history": [],
+      "expected_passages": [
+        "memoir-choosing-cambridge",
+        "bilingual-national-anthem"
+      ],
+      "direct_top5": [
+        "eulogy-cambridge",
+        "memoir-choosing-cambridge",
+        "bilingual-folk-stories",
+        "canberra-raffles",
+        "integration-schools"
+      ],
+      "strategy": "search",
+      "queries": [
+        "Why did Lee Kuan Yew choose Cambridge to study law",
+        "What language is used for Singapore's national anthem"
+      ],
+      "planned_top5": [
+        "memoir-choosing-cambridge",
+        "bilingual-national-anthem",
+        "eulogy-cambridge",
+        "lang-common",
+        "memoir-law-funding"
+      ],
+      "answer": "Saya memilih Cambridge karena London membuat saya terlalu lelah untuk belajar dengan tenang. Dosen hukum saya, Glanville Williams, menggambarkan Cambridge sebagai kota universitas yang lebih tenang. Saya mengunjunginya, Cecil Wong memperkenalkan saya kepada W. S. Thatcher di Fitzwilliam House, dan Thatcher menawarkan saya tempat untuk Januari 1947. [1]\n\nAdapun biaya kuliah hukum di Inggris, ibu saya dan saya menyusun cara membiayainya: tabungan dan perhiasannya dapat digabungkan dengan penghasilan saya dari pekerjaan kontrak dan pasar gelap masa perang. [2]\n\nMengenai lagu kebangsaan: bahasa Melayu dipilih sebagai bahasa nasional Singapura dan untuk lagu kebangsaannya. Bahasa Melayu, Tionghoa, Tamil, dan Inggris semuanya berstatus resmi, sementara pelayanan sipil tetap menjalankan pekerjaan sehari-hari dalam bahasa Inggris. [3]",
+      "citations": [
+        "memoir-choosing-cambridge",
+        "memoir-law-funding",
+        "bilingual-national-anthem"
+      ],
+      "mode": "archive",
+      "latency_ms": 2375,
+      "usage": {
+        "input_tokens": 1405,
+        "cached_input_tokens": 512,
+        "output_tokens": 308
+      }
+    },
+    {
+      "case": "conversational",
+      "question": "What did he think it would need before it could join APEC?",
+      "history": [
+        {
+          "role": "user",
+          "content": "How did Lee describe India's place in regional institutions in his 2005 lecture in New Delhi?"
+        },
+        {
+          "role": "assistant",
+          "content": "He discussed India's ties with ASEAN and the prospects for wider regional cooperation."
+        }
+      ],
+      "expected_passages": [
+        "india-apec"
+      ],
+      "direct_top5": [
+        "india-apec",
+        "india-reassess",
+        "india-manufacturing",
+        "balance-smallstates",
+        "global-exports"
+      ],
+      "strategy": "search",
+      "queries": [
+        "What did Lee Kuan Yew think India would need before it could join APEC?"
+      ],
+      "planned_top5": [
+        "india-apec",
+        "balance-smallstates",
+        "india-manufacturing",
+        "separation-interdependence",
+        "energy-regional-grid"
+      ],
+      "answer": "In my November 2005 lecture in New Delhi, I said that India would have a place in APEC in the future, but only after it had built extensive economic ties across the Pacific. That condition, not a timetable, was what I set out for its membership. [1]",
+      "citations": [
+        "india-apec"
+      ],
+      "mode": "archive",
+      "latency_ms": 1810,
+      "usage": {
+        "input_tokens": 1513,
+        "cached_input_tokens": 1152,
+        "output_tokens": 118
+      }
+    },
+    {
+      "case": "multi-hop",
+      "question": "How did the person Lee grew close to while checking on glue production later help with his public statements?",
+      "history": [],
+      "expected_passages": [
+        "memoir-market",
+        "eulogy-writing"
+      ],
+      "direct_top5": [
+        "memoir-market",
+        "memoir-stikfas",
+        "canberra-civic-identity",
+        "separation-decision",
+        "eulogy-writing"
+      ],
+      "strategy": "follow_up",
+      "queries": [
+        "Who did Lee Kuan Yew grow close to while checking on glue production?"
+      ],
+      "planned_top5": [
+        "memoir-market",
+        "memoir-stikfas",
+        "memoir-law-funding",
+        "eulogy-writing",
+        "canberra-civic-identity"
+      ],
+      "answer": "While I was making glue during the Japanese occupation, my friendship with Kwa Geok Choo grew through my visits to check on production, and I kept visiting her even after the business closed late in 1944. [1]\n\nYears later, when I represented postal workers in 1952, she revised my public statements. Her edits helped readers understand the case, and I credited her with shaping my preference for short sentences and the active voice. [2]",
+      "citations": [
+        "memoir-market",
+        "eulogy-writing"
+      ],
+      "mode": "archive",
+      "latency_ms": 1762,
+      "usage": {
+        "input_tokens": 1571,
+        "cached_input_tokens": 512,
+        "output_tokens": 181
+      }
+    },
+    {
+      "case": "both-in-first",
+      "question": "Why did Lee stop making the product Basrai Brothers asked him to find?",
+      "history": [],
+      "expected_passages": [
+        "memoir-stikfas",
+        "memoir-market"
+      ],
+      "direct_top5": [
+        "memoir-stikfas",
+        "memoir-market",
+        "global-exports",
+        "separation-decision",
+        "eastasia-engage"
+      ],
+      "strategy": "follow_up",
+      "queries": [
+        "What product did Basrai Brothers ask Lee Kuan Yew to find?"
+      ],
+      "planned_top5": [
+        "memoir-stikfas",
+        "memoir-law-funding",
+        "memoir-market",
+        "eulogy-writing",
+        "balance-interests"
+      ],
+      "answer": "The records support the intermediate fact: Basrai Brothers, a stationery shop, asked me during the Japanese occupation to find glue that was in short supply, and I financed experiments by Yong Nyuk Lin that produced the gum locally, which I sold as Stikfas. [1]\n\nThe records also give the reason production ended: I recalled making the glue for about six or seven months, and as shipping and trade dwindled, offices no longer needed the product; I stopped production late in 1944. [2]\n\nSo both the intermediate fact and the requested answer are established: the business stopped not because of Basrai Brothers but because wartime demand collapsed as shipping and trade declined. [1] [2]",
+      "citations": [
+        "memoir-stikfas",
+        "memoir-market"
+      ],
+      "mode": "limit",
+      "latency_ms": 3262,
+      "usage": {
+        "input_tokens": 1563,
+        "cached_input_tokens": 640,
+        "output_tokens": 246
+      }
+    },
+    {
+      "case": "ambiguous",
+      "question": "What did Lee think of that country's prospects?",
+      "history": [
+        {
+          "role": "user",
+          "content": "I am comparing India and Malaysia."
+        }
+      ],
+      "expected_passages": [],
+      "direct_top5": [
+        "balance-smallstates",
+        "global-exports",
+        "eastasia-engage",
+        "eastasia-forums",
+        "balance-interests"
+      ],
+      "strategy": "clarify",
+      "queries": [],
+      "planned_top5": [],
+      "answer": "Which country are you asking about—India or Malaysia?",
+      "citations": [],
+      "mode": "clarify",
+      "latency_ms": 522,
+      "usage": {
+        "input_tokens": 497,
+        "cached_input_tokens": 256,
+        "output_tokens": 30
+      }
+    },
+    {
+      "case": "greeting",
+      "question": "Hi, thanks!",
+      "history": [],
+      "expected_passages": [],
+      "direct_top5": [
+        "memoir-stikfas",
+        "bilingual-national-anthem",
+        "lang-practice",
+        "eulogy-writing",
+        "family-exercise"
+      ],
+      "strategy": "search",
+      "queries": [
+        "Hi, thanks!"
+      ],
+      "planned_top5": [
+        "memoir-stikfas",
+        "bilingual-national-anthem",
+        "lang-practice",
+        "eulogy-writing",
+        "family-exercise"
+      ],
+      "answer": "Hello, and you're welcome. I'm ready to help with a question about Lee Kuan Yew whenever you have one.",
+      "citations": [],
+      "mode": "limit",
+      "latency_ms": 1084,
+      "usage": {
+        "input_tokens": 1338,
+        "cached_input_tokens": 512,
+        "output_tokens": 66
+      }
+    },
+    {
+      "case": "scholarship",
+      "question": "How did the person who edited Lee's statements for striking postal workers get a place to study law at Cambridge?",
+      "history": [],
+      "expected_passages": [
+        "eulogy-writing",
+        "eulogy-cambridge"
+      ],
+      "direct_top5": [
+        "memoir-choosing-cambridge",
+        "canberra-self-government",
+        "eulogy-writing",
+        "eulogy-cambridge",
+        "canberra-raffles"
+      ],
+      "strategy": "follow_up",
+      "queries": [
+        "Who edited Lee Kuan Yew's statements for striking postal workers?",
+        "How did Kwa Geok Choo get a place to study law at Cambridge?"
+      ],
+      "planned_top5": [
+        "eulogy-writing",
+        "eulogy-cambridge",
+        "memoir-law-funding",
+        "memoir-choosing-cambridge",
+        "canberra-self-government"
+      ],
+      "answer": "The records identify the person who edited my statements for the striking postal workers as my wife, Kwa Geok Choo: she revised my public statements when I represented postal workers in 1952, and I credited her edits with helping readers understand the case and shaping my preference for short sentences and the active voice. [1]\n\nAs for how she got a place to study law at Cambridge: the records say she won a Queen's Scholarship in 1947 but initially lacked a Cambridge place; I obtained an introduction to Girton's head, who reviewed her academic record and admitted her, and both of us went on to study law. The records do not describe her formal application or admission process beyond that introduction and review. [2]\n\nOne caution: the records also describe how I arranged my own legal education in Britain, including funding and my own Cambridge admission through W. S. Thatcher at Fitzwilliam House, but none of that explains how she obtained her place. Any suggestion that my arrangements were hers would be unsupported by these records. [3] [4]",
+      "citations": [
+        "eulogy-writing",
+        "eulogy-cambridge",
+        "memoir-law-funding",
+        "memoir-choosing-cambridge"
+      ],
+      "mode": "limit",
+      "latency_ms": 5720,
+      "usage": {
+        "input_tokens": 3456,
+        "cached_input_tokens": 1664,
+        "output_tokens": 758
+      }
+    },
+    {
+      "case": "career",
+      "question": "What did the person whose friendship with Lee grew during visits to the glue business do for the postal workers' case years later?",
+      "history": [],
+      "expected_passages": [
+        "memoir-market",
+        "eulogy-writing"
+      ],
+      "direct_top5": [
+        "memoir-market",
+        "eulogy-writing",
+        "memoir-stikfas",
+        "memoir-law-funding",
+        "memoir-choosing-cambridge"
+      ],
+      "strategy": "follow_up",
+      "queries": [
+        "Who became friends with Lee Kuan Yew during visits to a glue business?"
+      ],
+      "planned_top5": [
+        "memoir-market",
+        "memoir-stikfas",
+        "memoir-law-funding",
+        "eulogy-writing",
+        "memoir-choosing-cambridge"
+      ],
+      "answer": "The records establish the intermediate fact: Lee Kuan Yew's friendship with Kwa Geok Choo grew during his visits to check on glue production, and he kept visiting her after that business closed. [1]\n\nThey also establish what she did for the postal workers' case years later: Lee recalled that his wife, Kwa Geok Choo, revised his public statements when he represented postal workers in 1952, and her edits helped readers understand the case. So the person was Kwa Geok Choo, and the answer is that she edited and revised his public statements on the case. [2]",
+      "citations": [
+        "memoir-market",
+        "eulogy-writing"
+      ],
+      "mode": "limit",
+      "latency_ms": 1845,
+      "usage": {
+        "input_tokens": 1595,
+        "cached_input_tokens": 640,
+        "output_tokens": 213
+      }
+    }
+  ]
+}

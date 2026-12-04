@@ -1,0 +1,4 @@
+deepeval==4.3.7
+openai==3.62.2
+python-dotenv==1.2.4
+portalocker==4.4.2
