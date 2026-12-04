@@ -37,7 +37,7 @@ class Chatbot:
         self.client = self.settings.make_client(timeout=45, max_retries=1) if use_llm else None
 
     def ask(self, question, history=None, rag=True):
-        """Return the reply, its citations, and the full list of retrieved passages."""
+        """Return the reply, its citations, and up to five passages selected for this turn."""
         question = question.strip()
         if not 0 < len(question) <= 1600:
             raise ValueError("Enter a question of 1 to 1,600 characters.")
@@ -84,6 +84,7 @@ class Chatbot:
                 if next_query.casefold() != queries[0].casefold():
                     queries.append(next_query)
                     bridge = reply["bridge"]
+                    # Keep the evidence for the first step in the final five passages.
                     first = [bridge, *(p for p in passages if p["id"] != bridge["id"])]
                     passages = merge_passages(first, self.archive.search(next_query, k=5))
                 reply = self._generate_answer(question, recent, passages, rag, usage)

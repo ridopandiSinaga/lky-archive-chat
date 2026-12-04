@@ -4,7 +4,7 @@ import re
 
 
 def assess(case, response):
-    """Count gold-passage checks only for questions with a source-backed answer."""
+    """Return this answer's mode and passage-ID checks, plus possible quotations for review."""
     gold = set(case["gold_ids"])
     retrieved = [item["id"] for item in response["retrieved"]]
     citations = [item["id"] for item in response["citations"]]

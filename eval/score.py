@@ -13,7 +13,7 @@ from statistics import mean
 import sys
 from tempfile import gettempdir
 
-# Score locally; only the configured judge receives the metric prompts.
+# Configure DeepEval before import to disable telemetry and tracing. Judging uses the DeepSeek API.
 os.environ.update({
     "DEEPEVAL_TELEMETRY_OPT_OUT": "1",
     "CONFIDENT_TRACING_ENABLED": "NO",
